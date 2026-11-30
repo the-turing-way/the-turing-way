@@ -76,6 +76,8 @@ project:
               title: Barriers
             - file: reproducible-research/overview/overview-resources.md
               title: Resources
+        - file: reproducible-research/ai-agent-standards.md
+          title: AI Agent Skills and Tools
         - file: reproducible-research/open.md
           title: Open Research
           children:
@@ -473,11 +475,6 @@ project:
               title: Validation and Generalisability
             - file: project-design/risks-of-bias/discrimination-bias.md
               title: Discrimination and Bias
-    # ===== Guide for Artificial Intelligence ========================================
-    - file: artificial-intelligence/artificial-intelligence.md
-      children:
-        - file: artificial-intelligence/ai-agent-standards.md
-          title: Standards for AI Agents
     # ===== Guide for Communication ========================================
     - file: communication/communication.md
       children:
