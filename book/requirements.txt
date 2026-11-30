@@ -188,7 +188,7 @@ six==1.17.0
     # via
     #   python-dateutil
     #   rfc3339-validator
-soupsieve==2.9.1
+soupsieve==4.0
     # via beautifulsoup4
 stack-data==0.6.3
     # via ipython
@@ -198,7 +198,7 @@ terminado==0.18.1
     #   jupyter-server-terminals
 tinycss2==1.5.1
     # via bleach
-tornado==6.5.9
+tornado==6.6.1
     # via
     #   ipykernel
     #   jupyter-client
