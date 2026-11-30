@@ -1,14 +1,18 @@
 (ai-agent-standards)=
 # AI Agent Skills and Tools for Reproducible Research
 
-An AI agent is a software system that can use a large language model (LLM) to interpret a task, decide what steps to take, and act through available tools or services.
+An Artificial Intelligence (AI) agent is a software system that can use a large language model (LLM) to interpret a task, decide what steps to take, and act through available tools or services.
+
+AI agents are increasingly used to support research workflows, from literature discovery and code generation to documentation, data stewardship and project management.
 In a research context, an agent might help draft documentation, inspect and write code, run tests, query project files, or coordinate steps in a workflow.
-Because agents can act on behalf of a user, their instructions, permissions, and connections to other systems should be carefully considered.
 
 AI agents can be configured in different ways.
 Two emerging standards are especially relevant: [Agent Skills](https://agentskills.io/home) and the [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro) (MCP).
 They solve related but different problems.
-They can help make research workflows more consistent and easier to document, but they do not themselves guarantee reproducible results.
+
+AI agents, like other AI systems, can be useful, but they also introduce new questions about reproducibility, accountability, security, privacy, authorship and maintenance.
+For example, documentation used for configuring agents can help make research workflows more consistent and easier to document, but they do not themselves guarantee reproducible results.
+Furthermore, since agents can act on behalf of a user, their instructions, permissions, and connections to other systems should be carefully considered.
 
 ## Agent Skills
 
