@@ -74,7 +74,8 @@ However, much research data is neither published nor openly available, for examp
 - Sensitive or access-restricted data
 - Very large collections made up of many individual files
 
-For these cases, there are PID systems designed for data in general, which can be assigned to resources regardless of whether they are public or have been formally published. They make it possible to reference, track, and manage data reliably throughout its life cycle, not just at the point of publication.
+For these cases, there are PID systems designed for data in general, which can be assigned to resources regardless of whether they are public or have been formally published. 
+They make it possible to reference, track, and manage data reliably throughout its life cycle, not just at the point of publication.
 
 A well-known example is [ePIC (the eScience Persistent Identifier Consortium)](https://www.pidconsortium.net/). Like DOIs, ePIC identifiers are based on the Handle System, so they resolve in the same reliable way. Because they are not tied to a publication workflow, they are well suited to research that need to identify and link data objects at a fine level of granularity, including data that is not (yet) public.
 
