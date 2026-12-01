@@ -66,7 +66,8 @@ You don't usually need to choose between DataCite and Crossref yourself - the re
 
 #### PIDs for Data in General
 
-DOIs are designed for outputs that are published and publicly citable. However, much research data is neither published nor openly available, for example:
+DOIs are designed for outputs that are published and publicly citable. 
+However, much research data is neither published nor openly available, for example:
 
 - Data that is still being collected or processed
 - Intermediate results in a larger workflow
