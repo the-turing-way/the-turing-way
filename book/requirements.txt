@@ -64,7 +64,7 @@ jsonschema[format-nongpl]==4.26.0
     #   nbformat
 jsonschema-specifications==2025.9.1
     # via jsonschema
-jupyter-book==2.1.6
+jupyter-book==2.2.0
     # via -r requirements.in
 jupyter-client==8.9.1
     # via
@@ -102,7 +102,7 @@ mistune==3.3.4
     # via nbconvert
 nbclient==0.11.0
     # via nbconvert
-nbconvert==7.17.1
+nbconvert==7.17.2
     # via jupyter-server
 nbformat==5.10.4
     # via
@@ -188,7 +188,7 @@ six==1.17.0
     # via
     #   python-dateutil
     #   rfc3339-validator
-soupsieve==2.9.1
+soupsieve==4.0
     # via beautifulsoup4
 stack-data==0.6.3
     # via ipython
@@ -198,7 +198,7 @@ terminado==0.18.1
     #   jupyter-server-terminals
 tinycss2==1.5.1
     # via bleach
-tornado==6.5.9
+tornado==6.6.1
     # via
     #   ipykernel
     #   jupyter-client
