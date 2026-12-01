@@ -2,7 +2,7 @@
 # Persistent Identifiers
 
 Persistent identifiers (PIDs) are long-lasting references to digital resources that remain valid even if the resource's location changes.
-They are fundamental to making research findable, accessible, and citable in the long term.
+By giving research a stable address, PIDs make it easier to find, access, and cite over the long term.
 Throughout this book, you'll see recommendations to "assign a DOI" or use persistent identifiers - this chapter explains what PIDs are, how they work, and how they enable FAIR and open research practices.
 
 <!-- TODO: Add illustration for persistent identifiers when available -->
@@ -64,6 +64,23 @@ The main difference is in their communities and the types of metadata they speci
 When you use a **trusted repository** (see our [chapter on data repositories](#rr-rdm-repository)), it will typically assign a DOI through one of these providers automatically.
 You don't usually need to choose between DataCite and Crossref yourself - the repository or publisher handles this for you.
 
+#### PIDs for Data in General
+
+DOIs are designed for outputs that are published and publicly citable. However, much research data is neither published nor openly available, for example:
+
+- Data that is still being collected or processed
+- Intermediate results in a larger workflow
+- Sensitive or access-restricted data
+- Very large collections made up of many individual files
+
+For these cases, there are PID systems designed for data in general, which can be assigned to resources regardless of whether they are public or have been formally published. They make it possible to reference, track, and manage data reliably throughout its life cycle, not just at the point of publication.
+
+A well-known example is [ePIC (the eScience Persistent Identifier Consortium)](https://www.pidconsortium.net/). Like DOIs, ePIC identifiers are based on the Handle System, so they resolve in the same reliable way. Because they are not tied to a publication workflow, they are well suited to research that need to identify and link data objects at a fine level of granularity, including data that is not (yet) public.
+
+In practice, the two approaches complement each other: PIDs for data in general support day-to-day data management and processing, while DOIs make selected outputs formally citable once they are ready to be shared.
+
+To learn more about PID systems and how they fit into research data architecture, see the [RDM Foundations chapter on PIDs](https://rdm-foundations.github.io/rdm-architecture/pids.html).
+
 ### PIDs for People
 
 [ORCID (Open Researcher and Contributor ID)](https://orcid.org/) provides unique identifiers for researchers.
@@ -108,7 +125,7 @@ For more on citing funding, see the section on [connection metadata in linking r
 
 These PID systems don't operate in isolation - they're designed to interconnect:
 
-- A **dataset** (DataCite DOI) can be linked to:
+- A **published dataset** (DataCite DOI) can be linked to:
   - The **researchers** who created it (ORCIDs)
   - Their **institutions** (ROR IDs)
   - The **grants** that funded it (Funder IDs)
@@ -139,7 +156,7 @@ When you assign a PID to a dataset, it becomes discoverable not just on the repo
 
 **PIDs point to access methods, even for restricted resources:**
 
-- PIDs resolve to a **landing page** that describes the resource and how to access it
+- PIDs resolve to a **landing page** (for published data) or a **metadata record** that describes the resource and how to access it
 - Even if data cannot be openly shared (for example, due to privacy concerns), the metadata describing it can be
 - Landing pages explain access conditions, embargo periods, or application processes
 - The PID remains valid even if access conditions change over time
@@ -151,20 +168,19 @@ See our chapters on [open data](#rr-open-data) and [sharing data](#rr-rdm-sharin
 
 **PIDs use standard systems that work across platforms:**
 
-- All DOIs use the same resolution infrastructure, regardless of who issued them
-- Standardized PID metadata formats enable automatic data exchange between systems
-- PIDs can be embedded in other metadata formats, citations, and databases
-- Relationship types (see [linking research outputs](#cm-citable-linking)) allow expressing connections in machine-readable ways
+- All DOIs resolve through the same infrastructure (doi.org), regardless of whether DataCite or Crossref issued them. Other PID types, such as ePIC handles, have their own resolvers.
+- Within a PID system, standardised metadata formats enable automatic data exchange. DOIs come with a common descriptive schema (creator, title, year), whereas ePIC handles have no mandatory descriptive metadata.
+- PIDs can be embedded in other metadata formats, citations, and databases.
+- Relationship types (see [linking research outputs](#cm-citable-linking)) allow expressing connections in machine-readable ways, including between resources that use different kinds of PIDs.
 
-This means tools and services can be built on top of PID infrastructure, creating value beyond what any single repository could provide.
+Because PIDs are shared and open, tools and services can draw on them across repositories, offering value that no single repository could provide on its own.
 
 ### Reusable
 
 **PIDs enable persistent citation and credit:**
 
 - Formal citation of research outputs beyond traditional publications
-- Track reuse and impact through citation networks
-- Clear attribution enables ethical reuse
+- DOIs specifically track reuse and impact through citation networks
 - Versioning through PIDs allows citing specific versions while maintaining connections to the conceptual work
 
 When combined with open [licenses](#rr-licensing), PIDs make it clear what can be reused and by whom.
@@ -185,7 +201,7 @@ PID metadata is:
 
 ### Core PID Metadata Properties
 
-While different PID providers have their own schemas, core properties typically include:
+Different PID providers have their own schemas. In the following we list the core attributes of DOIs:
 
 **Essential (usually required):**
 - **Identifier**: The PID itself (for example, DOI)
@@ -214,11 +230,17 @@ For comprehensive guidance on metadata, see our [chapter on documentation and me
 
 It's important to understand that PID metadata and domain-specific metadata serve different but complementary purposes:
 
-**PID metadata enables discovery:**
+**DOI metadata enables discovery:**
 - Works across all research domains
 - Optimized for search engines and aggregators
 - Minimal barrier to entry
 - Focus on core bibliographic information
+
+**Other PIDs can carry information for other purposes:**
+
+- ePIC handles can store technical information, such as the data location or a checksum. This information is organised in so-called [PID information types](https://rdm-foundations.github.io/rdm-architecture/pids.html#pid-profiles-and-pid-information-types).  
+- They do not require descriptive metadata, so description is usually handled by the infrastructure using them
+- ORCID iDs and ROR IDs identify people and organisations, linking outputs to those who created and funded them
 
 **Domain-specific metadata enables reuse:**
 - Follows community standards for a specific field (for example, Brain Imaging Data Structure for neuroscience)
@@ -226,8 +248,12 @@ It's important to understand that PID metadata and domain-specific metadata serv
 - May include specialized vocabularies or ontologies
 - Critical for understanding and working with the data
 
-**Both are needed:**
-Think of PID metadata as the catalog card that helps someone find a book in a library, while domain-specific metadata is the detailed table of contents and index inside the book.
+**All three levels of information are needed:**
+Think of a library: the shelf location tells you where to find a book, the catalogue card tells you what the book is, and the table of contents and index tells you what is inside it. Metadata about a research output works in the same way, and it comes from three different sources:
+
+- Access information (the shelf location): stored with the PID itself, for example the current location of the resource or its landing page. It answers the question where can I find it? In the case of the DOI that is simply the web location of the landing page, other PIDs may also contain information on how to access the data.
+- General publication information (the catalogue card): the descriptive metadata that comes with a DOI, such as title, creator, publisher, and publication year. It answers the question what is it, and who made it?
+- Domain-specific information (the table of contents and index): the detailed description taken from the metadata standards of a research field, such as methods, variables, or instruments. It answers the question what does it contain, and can I reuse it? This is the domain-specific metadata describing the data.
 
 Our [metadata chapter](#rr-rdm-metadata) discusses resources like [FAIRsharing](https://fairsharing.org/) that help you find the right domain-specific standards for your field.
 When you deposit in a repository, you'll typically provide both:
@@ -286,20 +312,20 @@ Geolocation: Oxfordshire, UK (51.7°N, 1.2°W)
 
 The rich metadata tells a much more complete story and enables many more discovery pathways.
 
-### How Repositories Generate PID Metadata
+### How Repositories Generate DOIs and their Metadata
 
-When you deposit research outputs in a **trusted repository** (see [our chapter on repositories](#rr-rdm-repository)), the repository handles PID creation and much of the metadata collection automatically:
+When you deposit research outputs in a **trusted repository** (see [our chapter on repositories](#rr-rdm-repository)), the repository handles DOI creation and much of the metadata collection automatically:
 
 1. **You provide information** through the repository's upload form (title, description, creators, and so on)
-2. **The repository generates** a PID (usually a DOI) through its relationship with DataCite or Crossref
-3. **The repository constructs** properly formatted PID metadata from your information
-4. **The repository registers** the PID and metadata with the PID provider
-5. **The PID provider makes** the metadata publicly searchable through their services
+2. **The repository generates** a DOI through its relationship with DataCite or Crossref
+3. **The repository constructs** properly formatted DOI metadata from your information
+4. **The repository registers** the DOI and metadata with the DOI provider
+5. **The DOI provider makes** the metadata publicly searchable through their services
 6. **The metadata is harvested** by aggregators and discovery services
 
 This automated process is one of the key benefits of using established repositories rather than just hosting files on a personal or institutional website.
 
-The repository also typically creates a **landing page** for your PID that displays the metadata in human-readable format and provides access to the resource itself.
+The repository also typically creates a **landing page** for your DOI that displays the metadata in human-readable format and provides access to the resource itself.
 
 (rr-rdm-pid-practical)=
 ## Practical Guidance
