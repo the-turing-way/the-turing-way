@@ -1,165 +1,177 @@
 ---
 abbreviations:
-  OSI: Open Source Initiative (https://opensource.org/) 
+  AI: Artificial Intelligence
+  ML: Machine Learning
+  LLM: Large Language Model
+  GPU: Graphics Processing Unit
+  OSI: Open Source Initiative
+  API: Application Programming Interface
 ---
+ 
 # Reproducibility in AI
-
-### Why reproducibility matters in AI
-
-AI systems have become a large part of human life and are increasingly used in our daily processes. Active and inactive users alike may interact with AI, either directly or indirectly.
-
-For researchers, this raises questions about how AI applies to science and how we can create AI systems that support the principle of reproducibility. Reproducibility is particularly important in AI because AI research often involves many interacting components, including data, models, code, computational environments, and stochastic processes.
-
-Reproducible research helps researchers examine, verify, and build on existing work. It provides a record of how results were produced, making it easier to identify errors, understand the basis for results, and avoid unnecessary duplication of effort.
-
-In AI research, these principles are particularly important because the final result can depend on many different parts of the research process. Changes to the training data, code, model configuration, software, hardware, or computational environment can affect the resulting model or its outputs.
-
-Understanding how these components affect reproducibility can therefore help researchers build on existing AI research and make its results easier to study and verify.
-
-We write about the benefits of reproducibility more extensively in the [Added Advantages](https://book.the-turing-way.org/reproducible-research/overview/overview-benefit/) chapter of *The Turing Way*.
-
-### What is an AI system?
-
-Before discussing reproducibility in AI, it is useful to establish what we mean by an AI system. There are several definitions of artificial intelligence, two of which are highlighted here.
-
-**Definition 1**
-
-> Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.
->
-> It is a field of research in engineering, mathematics and computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.
->
-> -- [Wikipedia](https://en.wikipedia.org/wiki/Artificial_intelligence#)
-
-**Definition 2**
-
-> An AI system is a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments.
->
-> Different AI systems vary in their levels of autonomy and adaptiveness after deployment, as defined by the OECD.
->
-> -- [Organisation for Economic Co-operation and Development (OECD)](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51/623da898-en.pdf)
-
-For the purposes of this chapter, we use the OECD definition of an AI system [@oecd2024ai].
-
-### What does "open source AI" mean?
-
-When discussing reproducibility, it is useful to consider how it relates to openness. Although reproducibility and openness are not the same thing, they can overlap.
-
-With AI, there is no universally agreed definition of what makes an AI system open source. Different definitions place emphasis on different components of an AI system. The discussion is usually about which structural elements of an AI system should be made available, how much of them should be available, and whether a single definition can adequately describe openness across different types of AI systems.
-
-Several definitions and frameworks have been proposed.
-
-For example, the [OSI Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition) frames openness around the freedoms to use, study, modify, and share an AI system.
-
-Other approaches place greater emphasis on the availability of training information and training code, and some also consider the availability of training data. One example is the [Open Weights definition](https://github.com/Open-Weights/Definition/blob/main/Definition.md).
-
-The [_Opening up ChatGPT_](https://opening-up-chatgpt.github.io/) resource, maintained by Liesenfeld, Lopez, and Dingemanse, provides an updated overview of models considered open source (Liesenfeld et al., 2023).
-
-For this chapter, we do not adopt one definition of open-source AI over another. Instead, we consider the different components of an AI system that may be relevant to understanding and reproducing it.
-
-These components can include:
-
-- model parameters, including weights and biases;
-- model architecture;
-- training and inference code;
-- training methodology and configuration;
-- intermediate checkpoints;
-- training datasets;
-- training-data composition, provenance, and preprocessing; and
-- software, hardware, and computational environments.
-
-These components can be available to different degrees. For example, a model may make its weights available while keeping its training data or training code unavailable. Having access to one component therefore does not necessarily mean that the system can be fully studied or reproduced.
-
-### What is reproducibility?
-
-For this chapter, we use the definition of reproducibility described by *The Turing Way*: research that can be independently recreated using the same data and code as the original work.
-
-We also draw on the work of Gundersen, Coakley, et al. [@gundersen2022sources], which discusses different sources and forms of reproducibility in machine learning.
-
-More specifically:
-
-> Interpretation reproducibility does not require the reproduced experiment to have the same or similar outcome nor analysis, but requires the interpretation to be the same as the original one.
->
-> -- Gundersen, Coakley, et al. (2022)
-
-The meaning of reproducibility can vary depending on the type of research being reproduced. In AI, it can be useful to consider both whether the same analysis can be performed and whether the process used to produce a model or result can be recreated.
-
-### How openness, open science, and reproducibility relate
-
-Open source, open science, and reproducibility are related, but they are not interchangeable.
-
-**Open source** concerns the freedoms to use, study, modify, and share the relevant components of a system. In AI, different definitions of open source differ in which components they consider relevant and what must be made available [@osi2024opensourceai; @openweightsdefinition].
-
-**Open science** is broader. It includes practices that make research more accessible, transparent, and reusable. In AI research, open science practices can support the independent evaluation and reproduction of research results [@gundersen2024open].
-
-**Reproducibility** concerns whether research results or computational processes can be independently recreated using the information and resources provided [@gundersen2022sources].
-
-These concepts can support one another, but one does not necessarily imply the others.
-
-An AI system may be open in some respects without providing everything needed to reproduce its training or results. For example, a model may provide access to its weights while not providing the training data or code needed to reproduce how those weights were produced.
-
-Similarly, a research project may provide enough information to reproduce its results without satisfying a particular definition of open source.
-
-For this chapter, we therefore do not try to establish a universal definition of what makes an AI system open source. Instead, we focus on the information and resources that can help make AI research reproducible.
-
-### Why can reproducibility in AI be difficult?
-
-In AI, reproducibility can be more complex because there are many moving parts that can affect the final result.
-
-For example, models are trained on data. The data is processed and converted into a form that can be used by the model. The model is then trained using particular code, parameters, and computational resources. The resulting model can then be used to produce outputs for users.
-
-Each of these steps can affect the final result.
-
-Two researchers may use the same model architecture and dataset but obtain different results because they use different software versions, hardware, hyperparameters, random seeds, preprocessing methods, or training configurations.
-
-In the same way, even when model weights are available, reproducing the process that generated those weights may require information about the training data, training code, computational environment, and training procedure.
-
-This is why an AI system should not necessarily be considered only in terms of its final model or its weights. For reproducibility, it may be necessary to document the broader process through which the model was developed, trained, and evaluated.
-
-In this chapter, we do not lean on either the OSI or Open Weights definition of openness. Instead, we follow *The Turing Way* philosophy of **" as closed as necessary, as open as possible."**
-
-Regardless of which definition of openness is used, the core question for reproducibility is:
-
-> **Can another researcher, using the same data, code, model configuration, and relevant computational environment, reproduce the reported results?**
-
-The answer will depend on the type of AI system and the type of result being reproduced. 
-
-However, there are some practices that can help researchers document the information needed to make reproduction possible:
-
-- **Document everything used:** Record data sources, dataset versions, code versions, model versions, hyperparameters, software dependencies, and computational requirements. Where possible, also document preprocessing steps, evaluation procedures, and the hardware used.
+ 
+AI and ML research is computational from end to end. In principle, that should make it easy to reproduce: the "laboratory" is a computer, and every input, instruction and output can be stored digitally. In practice, however, AI research has its own reproducibility crisis. Only part of AI research reproduces, the documentation behind results is often incomplete, and many systems described as "open" do not release enough for anyone to check their claims.
+ 
+This chapter is for researchers who build, train, evaluate or create AI systems. It does not repeat the general case for reproducible research, which is covered in [Overview of Reproducible Research](https://book.the-turing-way.org/reproducible-research/overview) in The Turing Way. Instead it focuses on what is specific to AI:
+ 
+- the evidence on how reproducible AI research is
+- the sources of irreproducibility that are particular to ML experiments
+- how "openness" in AI relates to reproducibility, and how to tell real openness from open-washing
+- examples of reproducible practice, and practical steps you can take in your own work
   
-- **Set and document random seeds:** Use fixed random seeds where appropriate to reduce variability between runs. A fixed seed does not guarantee bit-for-bit reproducibility across different software, hardware, or computational environments. However, recording the seed alongside other configuration information can help researchers reproduce the conditions of an experiment.
+## Terminology: what are we reproducing?
+ 
+The words *reproducible* and *replicable* can sometimes be used in contradictory ways across fields. Some communities use the two words interchangeably. Others use them for different things, but disagree on which word means "same data and same code, same result" and which means "new data or new methods, same finding" (Barba, 2018). The Turing Way's own definitions are set out in [Definitions of reproducibility](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions) in The Turing Way, and we follow them here.
+ 
+For AI work, it helps to be more precise about **what was shared** and **what was reproduced**. Gundersen et al. (2023) distinguish four types of reproducibility study, based on the documentation the original authors shared:
+ 
+| Type | What the original authors shared |
+| --- | --- |
+| R1 Description | Text only (for example, the paper) |
+| R2 Code | Text and code |
+| R3 Data | Text and data |
+| R4 Experiment | Text, code and data |
+ 
+They also describe three *degrees* of reproducibility, from strictest to loosest (Gundersen et al., 2023):
+ 
+- **Outcome reproducibility:** the reproduced experiment produces the same outputs, for example the same predicted label for every test example.
+- **Analysis reproducibility:** the outputs may differ, but the same analysis leads to the same conclusion.
+- **Interpretation reproducibility:** a different analysis, possibly of different outputs, still supports the original conclusion.
+This vocabulary is useful because "we could not reproduce the paper" can mean very different things. Retraining a large neural network almost never gives bit-identical weights, so outcome reproducibility is often out of reach. Analysis and interpretation reproducibility are usually what matters for scientific claims. They are also what you should design your experiments and documentation to support.
+ 
+## How reproducible is AI research?
+ 
+Several studies have tried to measure this directly:
+ 
+- Gundersen and Kjensmo (2018) surveyed 400 papers from the IJCAI and AAAI conferences. None documented all the variables needed for reproducibility, and on average only 20–30% of the relevant variables were documented. The outputs of the original experiments were shared in only about 4% of AI studies (Gundersen et al., 2023), so outcome reproducibility cannot even be checked for most work.
+- Attempts to independently reimplement 255 ML papers succeeded for about 63.5% of them (Raff, 2019, as reported in Gundersen et al. (2025)).
+- Gundersen et al. (2025) attempted to reproduce 30 highly cited AI studies. Eight could not be attempted because the data or hardware they needed was practically impossible to obtain. Of the rest, about half were reproduced fully or partly. The clearest predictor of success was sharing: 86% of studies that shared both code and data were fully or partly reproduced, compared with 33% of those that shared only data. Poor data documentation was linked to failure, but, surprisingly, the quality of code documentation was not, provided the code was shared at all.
+- Small implementation details can change results dramatically. In one experiment, 16 identical training runs of the same deep learning model gave test accuracies ranging from 9% to 99%. A survey in the same study found that 84% of practitioners were unsure or unaware of the variance introduced by implementation (Pham et al., 2020, as reported in Gundersen et al. (2023)).
+The message for researchers is encouraging as well as sobering. Sharing code and data is the single most effective thing you can do, and it works even when the code is not perfectly polished (Gundersen et al., 2025).
+ 
+## Why AI experiments are hard to reproduce
+ 
+ML experiments involve many design decisions, some made actively and some passively, which can change the conclusions. Gundersen et al. (2023) identify 41 such decisions and group them into six factors:
+ 
+| Factor | What it covers | Examples |
+| --- | --- | --- |
+| Study design | The overall plan for testing a hypothesis | Choosing metrics, datasets or baselines that do not match the research question |
+| Algorithmic | Randomness built into learning algorithms | Random weight initialisation, dropout, data shuffling, batch ordering, hyperparameter search method |
+| Implementation | The software and hardware the experiment runs on | Random seeds, library versions, non-deterministic GPU operations, floating-point precision |
+| Observation | The data and how it is prepared | Data leakage between training and test sets, preprocessing choices, dataset versions |
+| Evaluation | How outputs are measured and compared | Single runs instead of repeated runs, missing error estimates, inappropriate statistical tests |
+| Documentation | What is reported | Missing hyperparameters, undocumented data processing, unreported compute |
+ 
+A few of these deserve special attention because they surprise many researchers.
+ 
+**Sharing code is necessary but not sufficient.** A common misconception is that publishing the code guarantees reproducibility. Non-deterministic training, differences in software and hardware, preprocessing choices and optimisers can all mean that the same code gives different results (Han, 2025).
+ 
+**Fixing the random seed does not make a result robust.** A fixed seed makes a run repeatable, but rerunning it only reproduces the same draw. Instead, repeat the experiment with several *different* seeds and report the mean and spread, such as a standard deviation or confidence interval (Gundersen et al., 2023). Five runs or fewer can give misleading results (Henderson et al., 2018), so use more where you can, choosing the number with a power analysis (Colas et al., 2018) or, where runs are expensive, reporting interval estimates (Agarwal et al., 2021). Also vary the data split and hyperparameters, which can matter more than the seed (Bouthillier et al., 2021).
+ 
+**Hardware and parallelism introduce their own randomness.** GPU acceleration, parallel computation and floating-point precision limits can change results between runs, even when the model design is mathematically deterministic (Han, 2025). Deterministic GPU settings can give repeatable results on one device that still differ on another device (Nagarajan et al., 2019, as reported in Gundersen et al. (2023)). Reproducibility checklists tend to focus on software, but non-determinism has to be controlled at every level of the technical stack (Gundersen et al., 2023).
+ 
+**Scale is a barrier in itself.** Some experiments cannot be repeated by anyone without comparable data or computing resources (Gundersen et al., 2025). Training or even running large models requires infrastructure that most research groups do not have. Releasing model weights does not help much if few people can afford to run them (Solaiman et al., 2025).
+ 
+## Openness and reproducibility in AI
+ 
+For traditional software, "open source" has a well-understood meaning: the source code is released under a licence approved by the Open Source Initiative (OSI). AI systems are made of many more parts: training data, data processing code, training code, model weights, evaluation code, documentation, and the computing infrastructure needed to run them. Definitions of open source software do not translate easily to these systems (François et al., 2026).
+ 
+This matters for reproducibility, because what you can verify depends on which parts are released. A model whose weights are downloadable can be studied and fine-tuned. But if its training data and training code are not released, nobody can check how it was built or reproduce its training.
+ 
+### Open-washing
+ 
+Many models are promoted as "open source" while releasing only a fraction of their components. This practice is known as open-washing (White et al., 2024; Liesenfeld and Dingemanse, 2024). Widder et al. (2024) argue that claims about "open" AI are often imprecise, focus on a single stage of the AI life cycle, and overlook how concentrated large-scale AI development is. They identify three things that genuinely open AI can offer: transparency, reusability and extensibility. They also caution that openness alone does not shift the concentration of power in the AI sector.
+ 
+For reproducibility, the most important point is this: **without open training data, a model's training cannot be reproduced or scrutinised.** When you assess whether a system supports reproducible research, look at the data first.
+ 
+### The European Open Source AI Index
+ 
+The [European Open Source AI Index](https://osai-index.eu/) (OSAI Index) is a community-driven, evidence-based tool for checking openness claims. It is hosted at the Centre for Language and Speech Technology, Radboud University, and builds on earlier academic work tracking the openness of instruction-tuned text generators (Liesenfeld et al., 2023; Liesenfeld and Dingemanse, 2024). Its aims include countering open-washing and giving credit to providers who are genuinely open. The index covers models that generate text, images, code, video, and audio. Its underlying database is openly maintained on [Codeberg](https://codeberg.org/AI-technology-assessment/main-database), and researchers can contribute to it.
+ 
+The index rates each model on 14 dimensions, grouped into three areas (European Open Source AI Index, 2026):
+ 
+| Area | Dimensions |
+| --- | --- |
+| Availability | Base model data, end user model data, base model weights, end user model weights, training code |
+| Documentation | Code documentation, hardware architecture, preprint, peer-reviewed paper, model card, datasheet |
+| Access | Package, API and meta prompts, licences |
+ 
+Separating the *base model* from the *end user model* matters. Many models are pretrained on one dataset and then instruction-tuned on another, and a provider may be open about one stage but not the other.
+ 
+The index also shows how far apart two "open source" models can be. Its comparison of BloomZ and Llama 3.1, both described by their makers as open source, found that BloomZ documents its training data in detail. BloomZ also releases its source code under Apache 2.0 and comes with multiple preprints, peer-reviewed papers, a model card and a datasheet. Llama 3.1 gives only a vague description of its pretraining data, discloses nothing about its instruction-tuning data, and releases no training code. Its weights are released under a bespoke community licence after a consent step. The index concludes that Llama 3.1 is at best "open weights" (European Open Source AI Index, 2026).
+ 
+## Examples of reproducible practice
+ 
+**EleutherAI: science in the open.** EleutherAI began in 2020 as a volunteer effort to build a publicly available replication of GPT-3. It then went further than releasing results at the end: it carries out its research in public, so anyone can follow and contribute at every stage (Phang et al., 2022). Its work produced openly released language models, The Pile training dataset and the LM Evaluation Harness, a widely used toolkit for evaluating language models (Phang et al., 2022). Shared datasets and shared evaluation tools are themselves important infrastructure for reproducibility, because they let different groups compare results on the same basis.
+ 
+**Conference reproducibility programmes.** In 2019, NeurIPS introduced a reproducibility programme with three parts: a code submission policy, a community-wide reproducibility challenge, and an ML reproducibility checklist as part of paper submission (Pineau et al., 2021). The share of authors voluntarily submitting code rose from under 50% to nearly 75% (Pineau et al., 2021). Reproducibility checklists have since been adopted at most major ML and AI conferences. Related measures include datasheets for datasets, reproducibility challenges, and registered reports in some journals (Gundersen et al., 2023).
+ 
+**Applied AI in health.** In biomedical research, AI models inform decisions about diagnosis, drug development and patient care, so irreproducible results can cause real harm (Han, 2025). For digital tools that predict outbreaks of climate-sensitive infectious diseases, Phung et al. (2025) recommend openly releasing the study design, outputs and guidance documents. They suggest depositing the modelling software on a version control platform to make the tools more useful and reproducible, particularly in low- and middle-income countries.
+ 
+## A checklist for reproducible AI research
+ 
+- **State your hypothesis and analysis plan** before you run experiments, and make sure your metrics, datasets and baselines actually test it. Consider a registered report where your venue offers one.
+- **Version everything:** code, data, configuration files and software environments. See [Version Control](https://book.the-turing-way.org/reproducible-research/vcs) and [Reproducible Environments](https://book.the-turing-way.org/reproducible-research/renv) in The Turing Way.
+- **Prevent data leakage** by splitting your data before any feature selection, normalisation or other step that learns from the data (Han, 2025).
+- **Record seeds and run several of them.** Report the mean and variation across runs, not a single best run (Gundersen et al., 2023).
+- **Log your hardware and determinism settings**, including GPU type, numerical precision and any non-deterministic operations you could not control.
+- **Check for benchmark contamination.** Remove training documents that overlap with your test sets, and evaluate on data created after your training data was collected (Hu et al., 2024; Abdin et al., 2024).
+- **Track the compute you use.** It helps others judge whether they can reproduce your work, and it supports reporting of environmental impact.
+## Summary
+ 
+- AI research is computational, yet much of it does not reproduce, mainly because of incomplete documentation and unshared code and data.
+- Be precise about what was shared (R1–R4) and what degree of reproducibility you are aiming for (outcome, analysis or interpretation).
+- Randomness in algorithms, software and hardware means you should report variation across runs and document your full technical stack.
+- "Open" AI is a spectrum. Use tools such as the European Open Source AI Index to check claims, and remember that open training data is essential for reproducibility.
+- Sharing code and data is the most effective step you can take, even if your code is not perfect.
+## Further Resources
+ 
+- [European Open Source AI Index](https://osai-index.eu/): database of openness assessments for generative AI models
+- [Model Openness Tool](https://isitopen.ai/): a self-assessment tool based on the Model Openness Framework
+- [ML Reproducibility Challenge](https://reproml.org/): a community challenge to reproduce papers from major ML conferences
+- [Overview of Reproducible Research](https://book.the-turing-way.org/reproducible-research/overview): The Turing Way's overview of reproducible research
   
-- **Log all results:** Log successful and unsuccessful experiments. Recording failed approaches can prevent duplicated effort and provide a record of decisions made during development. Where possible, record the configuration associated with each result so that experiments can be traced back to the conditions under which they were performed.
-  
-- **Work with a checklist:** When working on an AI system, it can be easy to forget important steps or dependencies. A simple checklist can help identify what has been documented and what is still missing. The checklist should be adapted to the type of AI system and research being conducted.
-
-  At a minimum, consider documenting:
-  
-  - the data and its provenance;
-  - data preprocessing and transformations;
-  - model architecture and parameters;
-  - training and evaluation code;
-  - hyperparameters and configuration;
-  - random seeds;
-  - software dependencies and versions;
-  - hardware and computational environment;
-  - intermediate checkpoints where relevant; and
-  - evaluation procedures and results.
-
-Taken together, these practices can help make AI research easier to understand, verify, reproduce, and build upon.
-
-As referenced previously, the [*Opening up ChatGPT*](https://opening-up-chatgpt.github.io/) resource, maintained by Liesenfeld, Lopez, and Dingemanse, provides an updated overview of models considered open source [@liesenfeld2023opening].
-
-### References
-
-1. Gundersen, O. E., & Kjensmo, S. (2018). State of the art: Reproducibility in artificial intelligence. In *Proceedings of the AAAI Conference on Artificial Intelligence*, 32(1). [https://doi.org/10.1609/aaai.v32i1.11503](https://doi.org/10.1609/aaai.v32i1.11503)
-
-1. Gundersen, O. E., Coakley, K., & others. (2022). *Sources of irreproducibility in machine learning*. [Add the DOI or URL used in your existing `@gundersen2022sources` reference.]
-
-1. Liesenfeld, A., Lopez, A., & Dingemanse, M. (2023). Opening up ChatGPT: Tracking openness, transparency, and accountability in instruction-tuned text generators. In *CUI '23: Proceedings of the 5th International Conference on Conversational User Interfaces*. 10.1145/3571884.3604316
-
-1. Open Source Initiative. (2024). *The Open Source AI Definition 1.0*. [https://opensource.org/ai/open-source-ai-definition](https://opensource.org/ai/open-source-ai-definition)
-
-1. Organisation for Economic Co-operation and Development (OECD). (2024). *Explanatory memorandum on the updated OECD definition of an AI system*. [https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51/623da898-en.pdf](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51/623da898-en.pdf)
-
-1. The Turing Way Community. (2026). *The Turing Way: A handbook for reproducible, ethical and collaborative research*. [https://book.the-turing-way.org/](https://book.the-turing-way.org/)
+## References
+ 
+1. Abdin, Aneja, Behl, Bubeck et al. (2024). Phi-4 Technical Report. *arXiv preprint arXiv:2412.08905*. https://doi.org/10.48550/arXiv.2412.08905
+ 
+1. Agarwal, Schwarzer, Castro, Courville and Bellemare (2021). Deep Reinforcement Learning at the Edge of the Statistical Precipice. *Advances in Neural Information Processing Systems 34 (NeurIPS 2021)*. https://doi.org/10.48550/arXiv.2108.13264
+ 
+1. Barba (2018). Terminologies for Reproducible Research. *arXiv preprint arXiv:1802.03311*. https://doi.org/10.48550/arXiv.1802.03311
+ 
+1. Bouthillier, Delaunay, Bronzi, Trofimov, Nichyporuk, Szeto, Sepah, Raff, Madan, Voleti, Kahou, Michalski, Serdyuk, Arbel, Pal, Varoquaux and Vincent (2021). Accounting for Variance in Machine Learning Benchmarks. *Proceedings of Machine Learning and Systems 3 (MLSys 2021)*. https://doi.org/10.48550/arXiv.2103.03098
+ 
+1. Colas, Sigaud and Oudeyer (2018). How Many Random Seeds? Statistical Power Analysis in Deep Reinforcement Learning Experiments. *arXiv preprint arXiv:1806.08295*. https://doi.org/10.48550/arXiv.1806.08295
+ 
+1. European Open Source AI Index (2026). European Open Source AI Index. *https://osai-index.eu/*. Centre for Language and Speech Technology, Radboud University.
+ 
+1. François, Basdevant, Storchan, Bankston, Bdeir, Behlendorf, Debbah, Kapoor, LeCun, Surman, King-Turvey, Lambert, Maffulli, Marda, Shivkumar and Tunney (2026). Unpacking Open Source Artificial Intelligence: Toward a Framework for Openness in Foundation Models. *Communications of the ACM*, 69(8). https://doi.org/10.1145/3778264
+ 
+1. Gundersen and Kjensmo (2018). State of the Art: Reproducibility in Artificial Intelligence. *Proceedings of the Thirty-Second AAAI Conference on Artificial Intelligence (AAAI-18)*. https://doi.org/10.1609/aaai.v32i1.11503
+ 
+1. Gundersen, Coakley, Kirkpatrick and Gil (2023). Sources of Irreproducibility in Machine Learning: A Review. *arXiv preprint arXiv:2204.07610*. https://doi.org/10.48550/arXiv.2204.07610
+ 
+1. Gundersen, Cappelen, Mølnå and Nilsen (2025). The Unreasonable Effectiveness of Open Science in AI: A Replication Study. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.48550/arXiv.2412.17859
+ 
+1. Han (2025). Challenges of reproducible AI in biomedical data science. *BMC Medical Genomics*, 18, 8. https://doi.org/10.1186/s12920-024-02072-6
+ 
+1. Henderson, Islam, Bachman, Pineau, Precup and Meger (2018). Deep Reinforcement Learning That Matters. *Proceedings of the AAAI Conference on Artificial Intelligence*, 32(1). https://doi.org/10.1609/aaai.v32i1.11694
+ 
+1. Hu, Song, Deng, Wang, Chen, Zhou et al. (2024). YuLan-Mini: An Open Data-efficient Language Model. *arXiv preprint arXiv:2412.17743*. https://doi.org/10.48550/arXiv.2412.17743
+ 
+1. Liesenfeld and Dingemanse (2024). Rethinking open source generative AI: open-washing and the EU AI Act. *Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency (FAccT '24)*. https://doi.org/10.1145/3630106.3659005
+ 
+1. Liesenfeld, Lopez and Dingemanse (2023). Opening up ChatGPT: Tracking openness, transparency, and accountability in instruction-tuned text generators. *Proceedings of the 5th International Conference on Conversational User Interfaces (CUI '23)*. https://doi.org/10.1145/3571884.3604316
+ 
+1. Phang, Bradley, Gao, Castricato and Biderman (2022). EleutherAI: Going Beyond "Open Science" to "Science in the Open". *arXiv preprint arXiv:2210.06413*. https://doi.org/10.48550/arXiv.2210.06413
+ 
+1. Phung, Colón-González, Weinberger et al. (2025). Advancing adoptability and sustainability of digital prediction tools for climate-sensitive infectious disease prevention and control. *Nature Communications*, 16. https://doi.org/10.1038/s41467-025-56826-6
+ 
+1. Pineau, Vincent-Lamarre, Sinha, Larivière, Beygelzimer, d'Alché-Buc, Fox and Larochelle (2021). Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program). *Journal of Machine Learning Research*, 22(164), 1–20.
+ 
+1. Solaiman, Bommasani, Hendrycks, Herbert-Voss, Jernite, Skowron and Trask (2025). Beyond Release: Access Considerations for Generative AI Systems. *arXiv preprint arXiv:2502.16701*. https://doi.org/10.48550/arXiv.2502.16701
+ 
+1. White, Haddad, Osborne, Liu, Abdelmonsef, Varghese and Le Hors (2024). The Model Openness Framework: Promoting Completeness and Openness for Reproducibility, Transparency, and Usability in Artificial Intelligence. *arXiv preprint arXiv:2403.13784*. https://doi.org/10.48550/arXiv.2403.13784
+ 
+1. Widder, Whittaker and West (2024). Why 'open' AI systems are actually closed, and why this matters. *Nature*, 635, 827–833. https://doi.org/10.1038/s41586-024-08141-1
+ 
