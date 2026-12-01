@@ -261,11 +261,13 @@ Think of a library: the shelf location tells you where to find a book, the catal
 Metadata about a research output works in the same way, and it comes from three different sources:
 
 - Access information (the shelf location): stored with the PID itself, for example the current location of the resource or its landing page.
-  It answers the question where can I find it? In the case of the DOI that is simply the web location of the landing page, other PIDs may also contain information on how to access the data.
+  It answers the question where can I find it?
+  In the case of the DOI that is simply the web location of the landing page, other PIDs may also contain information on how to access the data.
 - General publication information (the catalogue card): the descriptive metadata that comes with a DOI, such as title, creator, publisher, and publication year.
   It answers the question what is it, and who made it?
 - Domain-specific information (the table of contents and index): the detailed description taken from the metadata standards of a research field, such as methods, variables, or instruments.
-  It answers the question what does it contain, and can I reuse it? This is the domain-specific metadata describing the data.
+  It answers the question what does it contain, and can I reuse it?
+  This is the domain-specific metadata describing the data.
 
 Our [metadata chapter](#rr-rdm-metadata) discusses resources like [FAIRsharing](https://fairsharing.org/) that help you find the right domain-specific standards for your field.
 When you deposit in a repository, you'll typically provide both:
