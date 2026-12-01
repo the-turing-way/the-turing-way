@@ -77,7 +77,9 @@ However, much research data is neither published nor openly available, for examp
 For these cases, there are PID systems designed for data in general, which can be assigned to resources regardless of whether they are public or have been formally published. 
 They make it possible to reference, track, and manage data reliably throughout its life cycle, not just at the point of publication.
 
-A well-known example is [ePIC (the eScience Persistent Identifier Consortium)](https://www.pidconsortium.net/). Like DOIs, ePIC identifiers are based on the Handle System, so they resolve in the same reliable way. Because they are not tied to a publication workflow, they are well suited to research that need to identify and link data objects at a fine level of granularity, including data that is not (yet) public.
+A well-known example is [ePIC (the eScience Persistent Identifier Consortium)](https://www.pidconsortium.net/).
+Like DOIs, ePIC identifiers are based on the Handle System, so they resolve in the same reliable way.
+Because they are not tied to a publication workflow, they are well suited to research that need to identify and link data objects at a fine level of granularity, including data that is not (yet) public.
 
 In practice, the two approaches complement each other: PIDs for data in general support day-to-day data management and processing, while DOIs make selected outputs formally citable once they are ready to be shared.
 
@@ -170,8 +172,10 @@ See our chapters on [open data](#rr-open-data) and [sharing data](#rr-rdm-sharin
 
 **PIDs use standard systems that work across platforms:**
 
-- All DOIs resolve through the same infrastructure (doi.org), regardless of whether DataCite or Crossref issued them. Other PID types, such as ePIC handles, have their own resolvers.
-- Within a PID system, standardised metadata formats enable automatic data exchange. DOIs come with a common descriptive schema (creator, title, year), whereas ePIC handles have no mandatory descriptive metadata.
+- All DOIs resolve through the same infrastructure (doi.org), regardless of whether DataCite or Crossref issued them.
+  Other PID types, such as ePIC handles, have their own resolvers.
+- Within a PID system, standardised metadata formats enable automatic data exchange.
+  DOIs come with a common descriptive schema (creator, title, year), whereas ePIC handles have no mandatory descriptive metadata.
 - PIDs can be embedded in other metadata formats, citations, and databases.
 - Relationship types (see [linking research outputs](#cm-citable-linking)) allow expressing connections in machine-readable ways, including between resources that use different kinds of PIDs.
 
@@ -203,7 +207,8 @@ PID metadata is:
 
 ### Core PID Metadata Properties
 
-Different PID providers have their own schemas. In the following we list the core attributes of DOIs:
+Different PID providers have their own schemas.
+In the following we list the core attributes of DOIs:
 
 **Essential (usually required):**
 - **Identifier**: The PID itself (for example, DOI)
@@ -240,9 +245,10 @@ It's important to understand that PID metadata and domain-specific metadata serv
 
 **Other PIDs can carry information for other purposes:**
 
-- ePIC handles can store technical information, such as the data location or a checksum. This information is organised in so-called [PID information types](https://rdm-foundations.github.io/rdm-architecture/pids.html#pid-profiles-and-pid-information-types).  
-- They do not require descriptive metadata, so description is usually handled by the infrastructure using them
-- ORCID iDs and ROR IDs identify people and organisations, linking outputs to those who created and funded them
+- ePIC handles can store technical information, such as the data location or a checksum.
+  This information is organised in so-called [PID information types](https://rdm-foundations.github.io/rdm-architecture/pids.html#pid-profiles-and-pid-information-types).  
+- They do not require descriptive metadata, so description is usually handled by the infrastructure using them.
+- ORCID iDs and ROR IDs identify people and organisations, linking outputs to those who created and funded them.
 
 **Domain-specific metadata enables reuse:**
 - Follows community standards for a specific field (for example, Brain Imaging Data Structure for neuroscience)
@@ -251,11 +257,15 @@ It's important to understand that PID metadata and domain-specific metadata serv
 - Critical for understanding and working with the data
 
 **All three levels of information are needed:**
-Think of a library: the shelf location tells you where to find a book, the catalogue card tells you what the book is, and the table of contents and index tells you what is inside it. Metadata about a research output works in the same way, and it comes from three different sources:
+Think of a library: the shelf location tells you where to find a book, the catalogue card tells you what the book is, and the table of contents and index tells you what is inside it.
+Metadata about a research output works in the same way, and it comes from three different sources:
 
-- Access information (the shelf location): stored with the PID itself, for example the current location of the resource or its landing page. It answers the question where can I find it? In the case of the DOI that is simply the web location of the landing page, other PIDs may also contain information on how to access the data.
-- General publication information (the catalogue card): the descriptive metadata that comes with a DOI, such as title, creator, publisher, and publication year. It answers the question what is it, and who made it?
-- Domain-specific information (the table of contents and index): the detailed description taken from the metadata standards of a research field, such as methods, variables, or instruments. It answers the question what does it contain, and can I reuse it? This is the domain-specific metadata describing the data.
+- Access information (the shelf location): stored with the PID itself, for example the current location of the resource or its landing page.
+  It answers the question where can I find it? In the case of the DOI that is simply the web location of the landing page, other PIDs may also contain information on how to access the data.
+- General publication information (the catalogue card): the descriptive metadata that comes with a DOI, such as title, creator, publisher, and publication year.
+  It answers the question what is it, and who made it?
+- Domain-specific information (the table of contents and index): the detailed description taken from the metadata standards of a research field, such as methods, variables, or instruments.
+  It answers the question what does it contain, and can I reuse it? This is the domain-specific metadata describing the data.
 
 Our [metadata chapter](#rr-rdm-metadata) discusses resources like [FAIRsharing](https://fairsharing.org/) that help you find the right domain-specific standards for your field.
 When you deposit in a repository, you'll typically provide both:
