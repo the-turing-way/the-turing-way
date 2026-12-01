@@ -94,7 +94,7 @@ def main():
             text.splitlines(), result.splitlines(),
             fromfile=str(args.file), tofile=f"{args.file} (converted)", lineterm=""))
         print("\n".join(diff) if diff else "No changes needed.")
-        return
+        sys.exit(1 if diff else 0)  # non-zero lets CI fail when changes are needed
     (args.output or args.file).write_text(result, encoding="utf-8")
 
 
