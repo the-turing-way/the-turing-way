@@ -5717,6 +5717,42 @@
       "contributions": [
         "content"
       ]
+    },
+    {
+      "login": "dhairyaagrawalcode",
+      "name": "Dhairya Agrawal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285950528?v=4",
+      "profile": "https://dhairya-agrawal.vercel.app/",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "chStaiger",
+      "name": "chStaiger",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8696302?v=4",
+      "profile": "https://github.com/chStaiger",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "bercedev",
+      "name": "berce",
+      "avatar_url": "https://avatars.githubusercontent.com/u/75228263?v=4",
+      "profile": "https://github.com/bercedev",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "Sukhdeep-Singh-Panesar",
+      "name": "Sukhdeep Singh . ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/180133321?v=4",
+      "profile": "http://sukhdeep-portfolio-lyart.vercel.app",
+      "contributions": [
+        "bug"
+      ]
     }
   ]
 }
