@@ -1,7 +1,7 @@
 (pd-sdpm)=
 # Managing Sensitive Data Projects
 
-```{figure} ../../figures/sensitive-data.jpg
+```{figure} ../../../figures/sensitive-data.jpg
 ---
 height: 500px
 name: Dealing with sensitive data
@@ -13,7 +13,7 @@ _The Turing Way_ project illustration by Scriberia. Used under a CC-BY 4.0 licen
 
 | Prerequisite |  Importance  |  Skill Level | Notes |
 | ------------ |------------- | ------|----|
-| {ref}`Sensitive Data Projects <pd-sdp>` | Helpful | Beginner |  |
+| [](#pd-sdp) | Helpful | Beginner |  |
 
 (pd-sdpm-summary)=
 ## Summary

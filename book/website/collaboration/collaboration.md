@@ -6,7 +6,7 @@
 Data science is defined by its interdisciplinarity.
 Our work can only reach its highest potential if there are diverse teams of people involved in designing and delivering the research or product.
 
-```{figure} ../figures/collaboration.*
+```{figure} ../../figures/collaboration.*
 ---
 name: collaboration
 width: 500px
@@ -19,12 +19,13 @@ There are many different skills required to work well in groups with a wide rang
 In this guide, we welcome contributions in developing guidance on the following (but not limited to) topics:
 
 * Designing a project that welcomes contributions
-* Distributed collaboration on GitHub
+* Distributed collaboration with git
 * Reviewing team member's contributions
 * Remote working
 * Running an inclusive event
 * Chairing a meeting
 * Defining explicit expectations
 * Participatory co-creation
+* Reaching out to collaborators
 
-Check out our [contributing guidelines](https://github.com/the-turing-way/the-turing-way/blob/main/CONTRIBUTING.md) to get involved.
+Check out our [contributing guidelines](#ch-contributing) to get involved.

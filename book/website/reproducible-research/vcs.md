@@ -6,27 +6,26 @@
 
 | Prerequisite | Importance | Notes |
 | -------------|----------|------|
-| {ref}`Experience with the command line<rr-overview-resources-commandline>` | Helpful |  |
+| [Experience with the command line](#rr-overview-resources-commandline) | Helpful |  |
 
 **Recommended Skill Level**: _Beginner-Intermediate_
 
 (rr-vcs-summary)=
 ## Summary
 
-No matter how your group is organized, the work of many contributors needs to be managed into a single set of shared working documents.
-Management of changes or revisions to any types of information made in a file or project is called versioning.
+No matter how your group is organized, the work of multiple contributors must be managed into a single set of shared working documents.
+Management of changes or revisions to any type of information made in a file or project is called versioning.
 
-In particular, reproducibility requires the provision of **the code and the data** that was used to produce a figure.
-In practice, data and code are modified regularly and one needs to record what was changed when, in order to provide provenance information. 
-As we will see in this chapter, version control has a lot of other advantages, which explains why most data science project are hosted on Git platforms.
+In particular, reproducibility requires providing **the code and the data** that were used to produce a figure.
+In practice, data, documentation and code are modified regularly.
+Each new change produces a new version of file, and within a project we need to record what was changed in a version, when, by whom and why, in order to provide provenance information.
 
-**Version control is an approach to record changes made in a file** or set of files over time so that you and your collaborators can track their history, review any changes, and revert or go back to earlier versions. 
-Management of changes or revisions to any types of information made in a file or project is called versioning.
-For example, when writing a paper with multiple collaborators, version control can help track what changed, who changed them, and what updates were made.
+**Version control is an approach to record changes made in a file** or set of files over time so that you and your collaborators can track their history, review any changes, and revert or go back to earlier versions.
+For example, when writing a paper with multiple collaborators, version control can help track what changed, who made the changes, and what updates were made.
 
+As we will see in this chapter, version control offers many other advantages, which is why most data science projects are hosted on platforms built on 'Git', one of the most widely used open source [version control systems](#rr-vcs-vcs) in the world.
 
-
-```{figure}  ../figures/project-history.*
+```{figure}  ../../figures/project-history.*
 ---
 name: project-history
 alt: >
@@ -42,17 +41,21 @@ alt: >
 ```
 
 
-In this chapter, we introduce  versioning best practices regardless of tools{ref}`in the workflow chapter<rr-vcs-workflow>`, before describing in more details the use of version control and {ref}`git for research projects<rr-vcs-git4research>` that comprise  documentation, datasets and code.
+In this chapter, we introduce versioning best practices regardless of tools in the [workflow chapter](#rr-vcs-workflow), before describing in more detail the use of version control and [git for research projects](#rr-vcs-git4research) that comprise  documentation, datasets and code.
 Most instructions given in this chapter will be indeed geared towards Git, which is most commonly used by researchers, and a web-based Git repository hosting service, [GitHub](https://github.com/), which facilitates online collaborations. 
-We also give information about {ref}`larger dataset versioning<rr-vcs-data>`, and introduce tools allowing the use Git workflows for this purpose, although Git is not appropriate for binary files versioning.
+We also provide information about [larger dataset versioning](#rr-vcs-data), and introduce tools that allow the use of Git workflows for this purpose, although Git is not suitable for versioning binary files.
 
+(rr-vcs-vcs)=
 ### Version control systems
 
-Different version control systems can be used through a program with a graphical user interface, web browser-based applications, or command-line tools.
+Version control systems (VCS) are software that enable users to track and manage changes in a project's files over time.
+VCS records what changes were made, when and by whom, and allow review and reverting files to a previous version.
+Some VCS also allow users to annotate and describe why and how the changes were made.
+Different VCS can be used through a program with a graphical user interface, web browser-based applications, or command-line tools.
 Tools such as Google Drive and Dropbox offer platforms to update files and share them with others in real-time, collaboratively.
 More sophisticated version control system exists within tools like [Google docs](https://docs.google.com/) or [HackMD](http://hackmd.io/).
 These allow collaborators to update files while storing each version in its version history (we will discuss this in detail).
-Advanced version control systems (VCS) such as [Git](https://en.wikipedia.org/wiki/Git), [Mercurial](https://www.mercurial-scm.org/), and [SVN](https://subversion.apache.org/) provide much more powerful tools.
+Advanced VCS such as [Git](https://en.wikipedia.org/wiki/Git), [Mercurial](https://www.mercurial-scm.org/), and [SVN](https://subversion.apache.org/) provide much more powerful tools.
 Accessing the version history and keeping control over the main version of your files are particular feature of these advanced tools.
 
 Versioning practices mainly come from managing changes in the code repositories.
@@ -80,6 +83,6 @@ Similarly, with version control, there is no need to leave unused chunks of code
 
 Finally, version control is invaluable for collaborative projects where different people work on the same data or code simultaneously and build on each other's work.
 Using a version control system, **changes made by different people can be tracked and often automatically combined**, saving a great deal of painstaking manual efforts.
-Using version control for your research project means that your work is more transparent. 
-Because all your actions are recorded, your studies are easier to reproduce and build upon.
-Moreover, version control hosting services such as {ref}`GitHub<cl-github-novice-motivation>`, GitLab and others provide a way to communicate and collaborate in a more structured way, such as in pull requests, code reviews, and issues.
+Using version control makes your research more transparent.
+Since all your actions are recorded, your studies become easier to reproduce and build upon.
+Moreover, version control hosting services such as [GitHub](#cl-github-novice-motivation), [GitLab](https://about.gitlab.com), [Codeberg](https://codeberg.org), [Bitbucket](https://bitbucket.org) and others provide a way to communicate and collaborate in a more structured way, such as in pull requests, code reviews, and issues.

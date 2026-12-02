@@ -22,14 +22,14 @@ Careers can be damaged/ended, vast sums of research funds can be wasted, and val
 
 Here's a couple of illustrations exemplifying of why should write tests:
 
-```{figure}  ../figures/testing-motivation1.*
+```{figure}  ../../figures/testing-motivation1.*
 ---
 name: testing-motivation1
 alt: "Headline of a December 2006 news article by Greg Miller, published in Science, titled A Scientist's Nightmare: Software Problem Leads to Five Retractions"
 ---
 ```
 
-```{figure}  ../figures/testing-motivation2.*
+```{figure}  ../../figures/testing-motivation2.*
 ---
 name: testing-motivation2
 alt: "News article by Lisa Grossman, published on Wired.com in November 2010, describing an inconsistency between the units of force expected as output and input of two pieces of software that resulted in the loss of a weather satellite when it reached its destination at Mars. The piece is titled November 10, 1999: Metric Math Mistake Muffed Mars Meteorology Mission"
@@ -51,7 +51,7 @@ Further, by formalising the testing process into a suite of tests that can be ru
 
 Testing also affords researchers much more peace of mind when working on/improving a project.
 After changing their code a researcher will want to check that their changes or fixes have not broken anything.
-Providing researchers with a fail-fast environment allows the rapid identification of failures introduced by changes to the code.
+Providing researchers with a {term}`fail-fast environment` allows the rapid identification of failures introduced by changes to the code.
 The alternative, of the researcher writing and running whatever small tests they have time for is far inferior to a good testing suite which can thoroughly check the code.
 
 Another benefit of writing tests is that it typically forces a researcher to write cleaner, more modular code as such code is far easier to write tests for, leading to an improvement in code quality.

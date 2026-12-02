@@ -21,7 +21,7 @@ You can have as many branches off of branches as you desire (for example, Featur
 Using branches keeps working code safe, particularly in collaborations.
 Each contributor can have their own branch or branches which are only merged into the main project when they are ready.
 
-```{figure} ../../figures/sub-branch.*
+```{figure} ../../../figures/sub-branch.*
 ---
 name: sub-branch
 alt: An illustration of branching in Git. There are four branches shown named main, Feature A, Feature B, and Feature A-1. Feature A and B are branches of the main branch, while Feature A-1 is a branch made from Feature A.
@@ -31,12 +31,12 @@ An illustration of branching in Git
 
 You can create a branch and switch to it using:
 ```
-git checkout -b name_of_your_new_branch
+git switch -c name_of_your_new_branch
 ```
 
 To change between branches, use the following command:
 ```
-git checkout name_of_the_branch
+git switch name_of_the_branch
 ```
 
 You must commit any work you have in progress before you can to switch to another branch.
