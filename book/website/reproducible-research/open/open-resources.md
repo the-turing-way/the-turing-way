@@ -1,21 +1,20 @@
 (rr-open-resources)=
 # Resources
 
-To learn more about recommended Open Research practices across disciplines, check out: [Open Research: Examples of good practice, and resources across disciplines](https://doi.org/10.31219/osf.io/3r8hb) {cite:ps}`Farran2025openpractices`.
+To learn more about recommended Open Research practices across disciplines, check out: [Open Research: Examples of good practice, and resources across disciplines](https://doi.org/10.31219/osf.io/3r8hb) @Farran2025openpractices.
 
 To learn more about Open Science in Spanish, check out [Herramientas de Ciencia Abierta](https://metadocencia.github.io/curso-herramientas-de-ciencia-abierta/)!
 
 (rr-open-resources-learn)=
 ## What to Learn Next
 
-If you have not had a chance already, take a look at the chapter on {ref}`rr-vcs`, particularly the sections on GitHub in the latter half.
+If you have not had a chance already, take a look at the chapter on [](#rr-vcs), particularly the sections on GitHub in the latter half.
 
-[This](http://book.openingscience.org.s3-website-eu-west-1.amazonaws.com/) book on open science has a great deal of interesting information.
-For information specific to open source software, [this](https://opensource.guide/) is a good place to look.
-For more information on DOIs and citing resources look [here](http://doi.org).
+[Opening Science](http://book.openingscience.org.s3-website-eu-west-1.amazonaws.com/) by Sönke Bartling & Sascha Friesike.
+For information specific to open source software, the [Open Source Guides](https://opensource.guide/) has more information.
 
 If you want to take a look at an active open source project, this textbook *is* one.
-The source can be found on GitHub [here](https://github.com/the-turing-way/the-turing-way), and for further details related to this project, you can take a look at the project [website](https://www.turing.ac.uk/research/research-projects/turing-way-handbook-reproducible-data-science).
+The source can be found on [GitHub](https://github.com/the-turing-way/the-turing-way).
 
 (rr-open-resources-references)=
 ## References
