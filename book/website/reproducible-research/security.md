@@ -32,7 +32,7 @@ The security principles introduced on this page can be applied to:
 ## Foundations
 
 Security is about controlling information: who can interact when with it, and 
-what they can do with it [2]. Security can be characterized by three closely related goals:
+what they can do with it [@owasp2026fundamentals]. Security can be characterized by three closely related goals:
 - *Confidentiality* protects data against unauthorized disclosure.
     - For instance, the personal data of survey participants must not be public.
     - As another example, software must prevent access to database.
