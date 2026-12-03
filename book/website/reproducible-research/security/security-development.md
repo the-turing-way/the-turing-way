@@ -2,19 +2,14 @@
 # Secure Software Development
 
 The principles of security can also be applied to the development and 
-collaboration workflow:
-- **Defense in depth**:
-    - Securing ssh keys adds a layer of security: If a developer's
-    laptop is stolen, the attacker may gain access to development environments 
-    in the cloud or on an HPC system. Securing ssh keys reduce the chances of this happening.
-    - When working in a bigger team on data in a shared file system, use 
-    access control policies so that users can only read/modify/execute 
-    files as they need. 
-- **Least privilege**: 
-    - Give different privileges to different developers on platforms such as
-    GitHub. For instance, only core maintainers can make releases, or letting
-    certain developers only modify parts of the code base.
+collaboration workflow.
 
+Defense in depth
+: When working with ssh keys, protecting them with a password prevents other actors from using them in case they manage to steal them.
+When working in a bigger team on data in a shared file system, using access control policies ensures that users can only read/modify/execute the files need. 
+
+Least privilege
+: When working with multiple developers, only allowing core maintainers to make releases reduces the risk that untrusted actors can inject malware and distribute it.
 
 ## Security in research and software development in the _Turing Way_
 
