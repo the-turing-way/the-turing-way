@@ -44,30 +44,24 @@ data are trustworthy.
     - For instance, [denial-of-service-attacks](https://en.wikipedia.org/wiki/Denial-of-service_attack) 
     reduce a server's uptime and thus its availability to users.
 
-Modern computing systems, particularly cloud services, are highly complex and
-rely on many interacting hardware and software components maintained by different 
-organizations. As a result, individual users usually have only limited control 
-over the overall security of these systems. Rather than attempting to make existing
-systems more secure, users should focus on avoiding introducing vulnerabilities
-or creating new attack paths.
+Modern computing systems, particularly cloud services, are highly complex and rely on many interacting hardware and software components maintained by different organizations.
+As a result, individual users usually have only limited control over the overall security of these systems. Rather than attempting to make existing systems more secure, users should focus on avoiding introducing vulnerabilities or creating new attack paths.
 
 (rr-security-principles)=
 
 ## Software Security Principles
 
 
-These goals can be achieved by designing the software securely, and by
-building/distributing it securely.
+These goals can be achieved by designing the software securely, and by building/distributing it securely.
 
 ### Secure design
 
 
-When designing software from a security perspective,
-the first question is to ask **what can go wrong**.
+When designing software from a security perspective, the first question is to ask **what can go wrong**.
 This activity is part of a design process called threat modeling. 
 
-The threat model differs case by case. Here are some example use cases
-and security aspects:
+The threat model differs case by case. 
+Here are some example use cases and security aspects:
 
 - Software that uses only public data, few developers and users:
 What happens if one of the developers' laptop is stolen?
@@ -91,28 +85,21 @@ and data? What happens if a tool is compromised? For further discussion
 on dependencies, also see the [specific section](#rr-security-managing-dependencies).
 
 
-Depending on what can go wrong, one needs to define **what to 
-do about it**. Incorporating this early in the design process
-ensures that security is not an afterthought.
+Depending on what can go wrong, one needs to define **what to do about it**. 
+Incorporating this early in the design process ensures that security is not an afterthought.
 
-For the secure design of software, it is useful to be aware of, and follow,
-security principles such as:
+For the secure design of software, it is useful to be aware of, and follow, security principles such as:
 
 #### No security guarantee
 
 No application or system is guaranteed to be protected from all attacks.
-The goal of security is to make an attack as unattractive
-as possible, by increasing the hurdles for a successful attack,
-and by minimizing the reward of an attack. 
-This principle also 
-matters for [managing dependencies](#rr-security-managing-dependencies).
+The goal of security is to make an attack as unattractive as possible, by increasing the hurdles for a successful attack, and by minimizing the reward of an attack. 
+This principle also matters for [managing dependencies](#rr-security-managing-dependencies).
 
 #### Least privilege and separation of duties
 
-Least privilege means that users should only be given access to the 
-resources they need for doing their job.
-Separation of duties means that tasks and responsibilities are distributed
-across different roles, so that no single person has access to everything.
+Least privilege means that users should only be given access to the resources they need for doing their job.
+Separation of duties means that tasks and responsibilities are distributed across different roles, so that no single person has access to everything.
 
 Examples:
 - A team develops code that uses an API to collect information. 
@@ -127,8 +114,7 @@ the data they need to see.
 
 #### Defense-in-depth
 
-Securing a system across different layers reduces the risk of a successful attack:
-if one layer fails, other layers still stand and protect the asset. 
+Securing a system across different layers reduces the risk of a successful attack: if one layer fails, other layers still stand and protect the asset. 
 
 Example:
 - To protect a data system, requiring users to log in gives one layer of protection.
@@ -138,8 +124,7 @@ by restricting access to information on the person name.
 
 #### Zero trust
 
-This principle assumes that all users, devices, and networks are untrusted
-and must be verified before they are processed further.
+This principle assumes that all users, devices, and networks are untrusted and must be verified before they are processed further.
 
 Example:
 - When collecting survey data through a questionnaire, there is a risk that
@@ -148,17 +133,16 @@ survey database. This can be avoided by sanitization techniques.
 
 ### Secure implementation
 
-Implementation concerns building and deploying the software as well as 
-managing the defects.
+Implementation concerns building and deploying the software as well as managing the defects.
 
 #### Documentation
 
-Software development teams should discuss, agree upon, and, where appropriate, document threats, security techniques, and tools. This increases awareness among all contributors and helps them follow good practices.
+Software development teams should discuss, agree upon, and, where appropriate, document threats, security techniques, and tools. 
+This increases awareness among all contributors and helps them follow good practices.
 
-For public codebases, a security policy can be added to the 
-repository. The policy gives instructions on how to report a security
-vulnerability to the developers confidentially instead of via a public report [6]. This reduces the risk 
-that the vulnerability is exploited by an attacker.
+For public codebases, a security policy can be added to the repository. 
+The policy gives instructions on how to report a security vulnerability to the developers confidentially instead of via a public report [6]. 
+This reduces the risk that the vulnerability is exploited by an attacker.
 
 In 2026, GitHub has added an experimental [feature for private vulnerability reports](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository).
 These are enabled per repository and allow a user to report a security-related issue to the repository maintainers.
@@ -167,8 +151,7 @@ These are enabled per repository and allow a user to report a security-related i
 (rr-security-managing-dependencies)=
 #### Managing dependencies
 
-Tracking dependencies is important also from a security point of view 
-because they can be an entry point for an attacker:
+Tracking dependencies is important also from a security point of view because they can be an entry point for an attacker:
 
 - If a dependency has a vulnerability, all users (including the developers) are potentially
 exposed to it. 
@@ -177,11 +160,9 @@ exposed to it.
 extracts secrets such as passwords whenever Python is called.
 - Developer tools such as editors or editor plugins can also be compromised and hence form a security risk for the security of the developer's machine and their data.
 
-Not only code and software, but also machine learning models
-are dependencies and can represent a threat. For instance, using the `pickle`
-module in Python to store and distribute machine learning model weights is vulnerable
-to arbitrary code execution. This is why the [`safetensors`](https://huggingface.co/docs/safetensors/index) format was
-introduced and should be used.
+Not only code and software, but also machine learning models are dependencies and can represent a threat. 
+For instance, using the `pickle` module in Python to store and distribute machine learning model weights is vulnerable to arbitrary code execution. 
+This is why the [`safetensors`](https://huggingface.co/docs/safetensors/index) format was introduced and should be used.
 
 **Reducing dependency risks**
 
@@ -222,8 +203,7 @@ fixes from dependencies.
 
 ## Ethics & Data Privacy
 
-The present section touches on ethics and data privacy from a perspective of software
-design and development.
+The present section touches on ethics and data privacy from a perspective of software design and development.
 For more information on ethics and data privacy, check out these sections:
 - [](#er-intro)
 - {ref}`Research Ethics for Social Data<er-social-data>`
@@ -234,14 +214,12 @@ For more information on ethics and data privacy, check out these sections:
 
 
 ### Institutional Compliance & Project Design
-Topics that cover the foundational steps taken before code is written, ensuring alignment 
-with institutional policies and ethical standards. 
+Topics that cover the foundational steps taken before code is written, ensuring alignment with institutional policies and ethical standards. 
 1. {ref}`Privacy and Security in Research Ethics Committees<er-committees>`
 2. {ref}`Data Security and Project Planning<pd-sdp>` 
 
 ### Data Privacy Strategies
-The chapter {ref}`Data Privacy Strategies<pd-sdpm-privacy>` discusses specific 
-strategies for keeping sensitive research data secure.
+The chapter {ref}`Data Privacy Strategies<pd-sdpm-privacy>` discusses specific strategies for keeping sensitive research data secure.
 
 ## Further Reading
 
