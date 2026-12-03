@@ -43,6 +43,7 @@ Clear and concise comments make it easier to get an fast overview of the changes
 This ensures that it is easy to find what you are looking for when you need to go back to a past version.
 Your collaborators will thank you, but so will future versions of yourself.
 
+(rr-vcs-workflow-signing-commits)=
 ## Signing commits and tags
 
 Signing commits helps ensure the integrity of contributions.

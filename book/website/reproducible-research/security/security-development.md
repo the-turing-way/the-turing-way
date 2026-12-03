@@ -20,10 +20,10 @@ The book covers specific aspects related to secure code development.
 Topics covering the active development phase, where code quality, input/output sanitation, 
 and configuration formats are strictly evaluated. 
 
-1. Code Quality chapter specifically mentions {ref}`Static Code Analysis <rr-code-quality>`
-2. Example of code execution vulnerabilities is given by {ref}`YAML Security Issues <rr-renv-yaml-security>`
-3. Checklist for the Code Review Process mentions {ref}`Security of New Code<rr-checklist-for-code-review:security-new-code>`
-4. Signed commits ensure integrity of the data in a version control system. See {ref}`Version Control workflow<rr-vcs-workflow>`
+1. [Static code analysis](#rr-code-quality-advantages) can help meet certain security standards.
+2. Opening untrusted YAML files is a [security risk](#rr-renv-yaml-security).
+3. Code review should consider security [in general](#rr-checklist-for-code-review:security) and for [new code](#rr-checklist-for-code-review:security-new-code).
+4. [](#rr-vcs-workflow-signing-commits) ensures integrity of software contributions.
 
 
 ### Sensitive Data and use of Third-party platforms/Services
@@ -31,8 +31,8 @@ and configuration formats are strictly evaluated.
 Topics focusing on securing the inputs of your research, tracking data gathering responsibly, 
 and keeping sensitive files safe. 
 
-1. {ref}`Electronic Lab Notebooks (ELNs)<rr-rdm-elns>` section mentions security concerns around ELNs. 
-2. {ref}`Keeping Sensitive Files Secure<pd-sdpw-sensitive-files>`, for instance, by preventing .env, passwords or API tokens from being committed to public repositories
+1. When choosing and working with [Electronic Lab Notebooks](#rr-rdm-elns), be aware of the data security they provide.
+2. Sensitive data, such as passwords and API tokens, [should not be committed to public repositories](#pd-sdpw-sensitive-files). 
 
 It is essential to understand the security implications of the third-party platforms and services 
 used in your research software workflows. For instance, the University of Sheffield provides an 
