@@ -1,9 +1,5 @@
-
 (rr-secure-development)=
-
-
 # Secure Software Development
-
 
 The principles of security can also be applied to the development and 
 collaboration workflow:
