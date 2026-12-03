@@ -70,10 +70,11 @@ The threat model differs case by case. Here are some example use cases
 and security aspects:
 
 - Software that uses only public data, few developers and users:
-happens if one of the developers' laptop is stolen? How does the team
+What happens if one of the developers' laptop is stolen?
+How does the team
 minimize the risks from this?
 - Software that handles sensitive data: How does the system
-protect data from illegitimate requests from an insider---an
+protect data from illegitimate requests from an insider, an
 administrator, analyst or developer? Do they all need access 
 to the entire data system?
 - Software with many contributors where not everyone knows each other:
@@ -83,7 +84,8 @@ developer that aims to steal others' credentials?
 an attacker that uses the software to infiltrate users' systems?
 - An application that is exposed to the internet on a server: [Web Server Setup](#rr-webserver).
 - Third-party software that is used during development
-(interpreters, dependencies, IDE's and plugins, etc.): Are they obtained from
+(such as interpreters, dependencies, IDE's and plugins):
+Are they obtained from
 trusted sources? What level of access rights do they have on the user's system
 and data? What happens if a tool is compromised? For further discussion
 on dependencies, also see the [specific section](#rr-security-managing-dependencies).
@@ -186,7 +188,9 @@ introduced and should be used.
 A few rules help reduce risks from dependencies:
 
 - Be conscious about _dependencies_ and _developer tools_ you choose to use -- it is about trade-offs:
-    - On the one hand, don't reinvent the wheel -- there are myriads of great open source tools that are there for you to use. That means you do not need to build that functionality on your own!
+    - On the one hand, don't reinvent the wheel:
+There are myriads of great open source tools that are there for you to use.
+That means you do not need to build that functionality on your own!
     - Be careful with dependencies that only add trivial or obscure functionality.
 - Obtain _dependencies_ and _developer tools_ from trusted sources
     - Choose providers that have an effective security policy in place for their content. 
@@ -252,4 +256,4 @@ It provides dedicated sections about security design and security principles wit
 
 In Github and similar services, you can give instructions for how to report a security vulnerability in your project by adding a security policy to your repository: @noauthor_github_security_policy_nodate.
 
-PyPI and CRAN provide programming language-specific policies for Python  and R  packages respectively: @noauthor_pypi_reporting_nodate, @noauthor_cran_policy_nodate.
+PyPI and CRAN provide programming language-specific policies for Python and R packages respectively: @noauthor_pypi_reporting_nodate, @noauthor_cran_policy_nodate.
