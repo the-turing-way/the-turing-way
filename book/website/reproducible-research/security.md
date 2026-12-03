@@ -101,16 +101,19 @@ This principle also matters for [managing dependencies](#rr-security-managing-de
 Least privilege means that users should only be given access to the resources they need for doing their job.
 Separation of duties means that tasks and responsibilities are distributed across different roles, so that no single person has access to everything.
 
-Examples:
-- A team develops code that uses an API to collect information. 
+:::{hint} Examples
+**Not sharing API keys.**
+A team develops code that uses an API to collect information. 
 Each team member uses their own API key that they store locally.
 They make sure that they do not accidentally include their key in the shared codebase.
-- In the spirit of Open Science, a team shares their code publicly via GitHub
-repositories. Sensitive participant data is, however, only shared via 
-institutionally approved services.
-- In a system that collects sensitive personal data from a survey, use role-based 
-database access so that developers, users and administrators only see
-the data they need to see.
+
+**Separating sensitive data from code.**
+In the spirit of Open Science, a team shares their code publicly via GitHub repositories. 
+Sensitive participant data is, however, only shared via institutionally approved services.
+
+**Role-based access to databases.**
+In a system that collects sensitive personal data from a survey, use role-based database access so that developers, users and administrators only see the data they need to see.
+:::
 
 #### Defense-in-depth
 
@@ -118,8 +121,7 @@ Securing a system across different layers reduces the risk of a successful attac
 
 :::{hint} Example
 To protect a data system, requiring users to log in gives one layer of protection.
-Another layer comes from restricting which data a user can see, for instance
-by restricting access to information on the person name.
+Another layer comes from restricting which data a user can see, for instance by restricting access to information on the person name.
 :::
 
 
@@ -127,10 +129,10 @@ by restricting access to information on the person name.
 
 This principle assumes that all users, devices, and networks are untrusted and must be verified before they are processed further.
 
-Example:
-- When collecting survey data through a questionnaire, there is a risk that
-an attacker enters malicious answers that allow them to extract data from the 
-survey database. This can be avoided by sanitization techniques.
+:::{hint} Example
+When collecting survey data through a questionnaire, there is a risk that an attacker enters malicious answers that allow them to extract data from the survey database. 
+This can be avoided by sanitization techniques.
+:::
 
 ### Secure implementation
 
