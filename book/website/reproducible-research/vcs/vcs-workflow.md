@@ -45,14 +45,6 @@ Your collaborators will thank you, but so will future versions of yourself.
 
 ## Signing commits and tags
 
-In bigger development teams, signing commits helps ensure the integrity of the 
-contributions---by verifying the identities behind commits. In `git`,
-one can use "GNU privacy guard" (GPG) to verify that commits and tags come from a trusted source. 
-
-#### Further reading
-
-- Read more about GPG here: https://en.wikipedia.org/wiki/GNU_Privacy_Guard.
-- Read more about signing commits in the git documentation: https://git-scm.com/book/ms/v2/Git-Tools-Signing-Your-Work
-
-
-
+Signing commits helps ensure the integrity of contributions.
+By verifying signatures we can validate who has created a commit.
+In `git`, GNU privacy guard (GPG) [can be used to sign commits and validate signatures. 
