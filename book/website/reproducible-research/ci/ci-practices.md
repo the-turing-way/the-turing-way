@@ -25,7 +25,7 @@ One approach is to use different levels of testing, with different subgroups bei
 
 ## Dependencies tracking
 
-Checking for dependency updates should be done regularly. It can save a lot of time, avoiding bugs due to code dependent on deprecated functionality. Also see the 'Reducing dependency risks' section in the Security section{ref}`rr-security`.
+Checking for dependency updates should be done regularly. It can save a lot of time, avoiding bugs due to code dependent on deprecated functionality. Also see [](#rr-security-managing-dependencies).
 
 ## Consistency throughout the pipeline
 
