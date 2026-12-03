@@ -206,7 +206,7 @@ A few rules help reduce risks from dependencies:
 fixes from dependencies.
     - To reduce exposure to supply chain attacks, consider reducing 
     immediate upgrades to new versions: For instance, `uv` allows for 
-    specifying a time lag (e.g. 1 week) for upgrading dependencies in deployed software ([dependency cooldowns](https://docs.astral.sh/uv/concepts/resolution/#dependency-cooldowns)). 
+    specifying a time lag (for example, 1 week) for upgrading dependencies in deployed software ([dependency cooldowns](https://docs.astral.sh/uv/concepts/resolution/#dependency-cooldowns)). 
     This gives maintainers of dependencies time to react.
 - Regularly run vulnerability scans for your dependencies.
     - [GitHub Dependabot](https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/dependabot-quickstart) for generic dependency checks.
