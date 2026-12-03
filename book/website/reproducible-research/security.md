@@ -29,33 +29,45 @@ The security principles introduced on this page can be applied to:
 2. [Secure deployment](#rr-secure-deployment)
 1. [Web server security](#rr-webserver)
 
-## Foundations
-
-Security is about controlling information: who can interact when with it, and 
-what they can do with it [@owasp2026fundamentals]. Security can be characterized by three closely related goals:
-- *Confidentiality* protects data against unauthorized disclosure.
-    - For instance, the personal data of survey participants must not be public.
-    - As another example, software must prevent access to database.
-- *Integrity* protects data against unauthorized modification or assures that 
-data are trustworthy.
-    - For instance, before a bank transfer is executed, it is important
-    to validate that the receiver has not been manipulated.
-- *Availability* protects services that provide access to data.
-    - For instance, [denial-of-service-attacks](https://en.wikipedia.org/wiki/Denial-of-service_attack) 
-    reduce a server's uptime and thus its availability to users.
-
 Modern computing systems, particularly cloud services, are highly complex and rely on many interacting hardware and software components maintained by different organizations.
 As a result, individual users usually have only limited control over the overall security of these systems. Rather than attempting to make existing systems more secure, users should focus on avoiding introducing vulnerabilities or creating new attack paths.
+
+## Foundations
+
+Security is about controlling information: 
+who can interact when with it, and what they can do with it [@owasp2026fundamentals]. 
+
+Security can be characterized by three closely related goals.
+
+Confidentiality
+: Protects data against unauthorized disclosure.
+
+:::{hint} Example
+The personal data of survey participants must not be public.
+:::
+
+Integrity
+: Protects data against unauthorized modification or assures that data are trustworthy.
+
+
+:::{hint} Example
+Before a bank transfer is executed, it is important to validate that the adress of the receiver has not been manipulated.
+:::
+
+Availability
+: Protects services that provide access to data.
+
+:::{hint} Example
+[Denial-of-service-attacks](https://en.wikipedia.org/wiki/Denial-of-service_attack) must be prevented because they reduce a server's uptime and thus its availability to users.
+:::
 
 (rr-security-principles)=
 
 ## Software Security Principles
 
-
-These goals can be achieved by designing the software securely, and by building/distributing it securely.
+The three goals can be achieved by designing the software securely, and by building and distributing it securely.
 
 ### Secure design
-
 
 When designing software from a security perspective, the first question is to ask **what can go wrong**.
 This activity is part of a design process called threat modeling. 
