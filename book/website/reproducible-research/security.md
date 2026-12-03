@@ -73,29 +73,32 @@ When designing software from a security perspective, the first question is to as
 This activity is part of a design process called threat modeling. 
 
 The threat model differs case by case. 
-Here are some example use cases and security aspects:
+The following examples illustrate use cases and security aspects.
 
-- Software that uses only public data, few developers and users:
+:::{hint} Example threat models
+
+**Software that uses only public data, few developers and users.**
 What happens if one of the developers' laptop is stolen?
-How does the team
-minimize the risks from this?
-- Software that handles sensitive data: How does the system
-protect data from illegitimate requests from an insider, an
-administrator, analyst or developer? Do they all need access 
-to the entire data system?
-- Software with many contributors where not everyone knows each other:
-How does the development process protect from an adversarial
-developer that aims to steal others' credentials?
-- Software that is distributed to hundreds of users: How does it protect from
-an attacker that uses the software to infiltrate users' systems?
-- An application that is exposed to the internet on a server: [Web Server Setup](#rr-webserver).
-- Third-party software that is used during development
-(such as interpreters, dependencies, IDE's and plugins):
-Are they obtained from
-trusted sources? What level of access rights do they have on the user's system
-and data? What happens if a tool is compromised? For further discussion
-on dependencies, also see the [specific section](#rr-security-managing-dependencies).
+How does the team minimize the risks from this?
 
+**Software that handles sensitive data.**
+How does the system protect data from illegitimate requests from an insider, an administrator, analyst or developer? 
+Do they all need access to the entire data system?
+
+**Software with many contributors where not everyone knows each other.**
+How does the development process protect from an adversarial developer that aims to steal others' credentials?
+
+**Software that is distributed to hundreds of users.**
+How does it protect from an attacker that uses the software to infiltrate users' systems?
+
+**Third-party software that is used during development (such as interpreters, dependencies, IDE's and plugins).**
+Are they obtained from trusted sources? 
+What level of access rights do they have on the user's system and data? 
+What happens if a tool is compromised? For further discussion on dependencies, also see the [specific section](#rr-security-managing-dependencies).
+
+**An application that is exposed to the internet on a server**
+See [Web Server Setup](#rr-webserver).
+:::
 
 Depending on what can go wrong, one needs to define **what to do about it**. 
 Incorporating this early in the design process ensures that security is not an afterthought.
