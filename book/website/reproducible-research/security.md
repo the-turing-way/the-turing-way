@@ -116,10 +116,11 @@ the data they need to see.
 
 Securing a system across different layers reduces the risk of a successful attack: if one layer fails, other layers still stand and protect the asset. 
 
-Example:
-- To protect a data system, requiring users to log in gives one layer of protection.
+:::{hint} Example
+To protect a data system, requiring users to log in gives one layer of protection.
 Another layer comes from restricting which data a user can see, for instance
 by restricting access to information on the person name.
+:::
 
 
 #### Zero trust
