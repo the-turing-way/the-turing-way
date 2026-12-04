@@ -75,9 +75,9 @@ This activity is part of a design process called threat modeling.
 The threat model differs case by case. 
 The following examples illustrate use cases and security aspects.
 
-:::{hint} Example threat models
+:::{hint} Example projects and security considerations
 
-**Software that uses only public data, few developers and users.**
+**Software that uses only public data and has few developers and users.**
 What happens if one of the developers' laptop is stolen?
 How does the team minimize the risks from this?
 
@@ -96,14 +96,14 @@ Are they obtained from trusted sources?
 What level of access rights do they have on the user's system and data? 
 What happens if a tool is compromised? For further discussion on dependencies, also see the [specific section](#rr-security-managing-dependencies).
 
-**An application that is exposed to the internet on a server**
+**An application that is exposed to the internet on a server.**
 See [Web Server Setup](#rr-webserver).
 :::
 
 Depending on what can go wrong, one needs to define **what to do about it**. 
 Incorporating this early in the design process ensures that security is not an afterthought.
 
-For the secure design of software, it is useful to be aware of, and follow, security principles such as:
+For the secure design of software, it is useful to be aware of and follow these security principles.
 
 #### No security guarantee
 
@@ -136,7 +136,7 @@ Securing a system across different layers reduces the risk of a successful attac
 
 :::{hint} Example
 To protect a data system, requiring users to log in gives one layer of protection.
-Another layer comes from restricting which data a user can see, for instance by restricting access to information on the person name.
+Another layer comes from restricting which data a user can see, for instance by restricting access to certain columns.
 :::
 
 
@@ -169,55 +169,64 @@ These are enabled per repository and allow a user to report a security-related i
 (rr-security-managing-dependencies)=
 #### Managing dependencies
 
-Tracking dependencies is important also from a security point of view because they can be an entry point for an attacker:
+Tracking dependencies is important also from a security point of view because they can be an entry point for an attacker.
 
-- If a dependency has a vulnerability, all users (including the developers) are potentially
-exposed to it. 
-- So-called *supply chain attacks* are deliberate attempts to inject malicious code into widely used packages. Attackers aim to introduce hidden vulnerabilities into valuable target systems that rely on the compromised dependencies.
-    - For example, in an incident from 2026, the `lite-llm` package contained code that
-extracts secrets such as passwords whenever Python is called.
-- Developer tools such as editors or editor plugins can also be compromised and hence form a security risk for the security of the developer's machine and their data.
+First, if a dependency has a vulnerability, all users (including the developers) are potentially exposed to it. 
 
-Not only code and software, but also machine learning models are dependencies and can represent a threat. 
+Second, so-called *supply chain attacks* are deliberate attempts to inject malicious code into widely used packages. 
+Such attacks aim to introduce hidden vulnerabilities into valuable target systems that rely on the compromised dependencies.
+For example, in an incident from 2026, the `lite-llm` package contained code that extracts secrets such as passwords whenever Python is called.
+
+Third, developer tools such as editors or editor plugins can also be compromised and hence form a security risk for the security of the developer's machine and their data.
+
+Fourth, not only code and software, but also machine learning models are dependencies and can represent a threat. 
 For instance, using the `pickle` module in Python to store and distribute machine learning model weights is vulnerable to arbitrary code execution. 
 This is why the [`safetensors`](https://huggingface.co/docs/safetensors/index) format was introduced and should be used.
 
-**Reducing dependency risks**
+A few rules help reduce risks from dependencies.
 
-A few rules help reduce risks from dependencies:
-
-- Be conscious about _dependencies_ and _developer tools_ you choose to use -- it is about trade-offs:
-    - On the one hand, don't reinvent the wheel:
-There are myriads of great open source tools that are there for you to use.
+**Be conscious about _dependencies_ and _developer tools_ you choose to use.**
+This is about trade-offs:
+On the one hand, don't reinvent the wheel; there are myriads of great open source tools that are there for you to use.
 That means you do not need to build that functionality on your own!
-    - Be careful with dependencies that only add trivial or obscure functionality.
-- Obtain _dependencies_ and _developer tools_ from trusted sources
-    - Choose providers that have an effective security policy in place for their content. 
-    For example, GitHub only performs minimal checks on repositories. 
-    Instead, for R, CRAN [8] has a thorough review process and strict guidelines.
-    For Python, while PyPI does not review software by default, it has a mechanism
-    for reporting and removing malware [7].
-    - Download software such as VSCode, RStudio, conda-forge and git directly from the developers' websites.
-    - Prefer software and packages that have been available for some time. This increases the likelihood that the community has not found any structural vulnerabilities or exposed the developer as being malicious.
-- Prefer widely used existing frameworks and tools, especially those implementing core security features. They are likely more secure because they have been hardened "in the wild".
-- Prefer software and packages that are still under active development and that don't rely on outdated dependencies.
-- Be mindful of the number of dependencies that are used in your project, including the ones used by the dependencies on their own.
-    - The more dependencies you use, the higher the chance that one of them might be compromised.
-    - Consider checking for and removing dependencies that are no longer needed by your software.
-- Keep dependencies up to date. 
-    - This ensures that you and your users receive security
-fixes from dependencies.
-    - To reduce exposure to supply chain attacks, consider reducing 
-    immediate upgrades to new versions: For instance, `uv` allows for 
-    specifying a time lag (for example, 1 week) for upgrading dependencies in deployed software ([dependency cooldowns](https://docs.astral.sh/uv/concepts/resolution/#dependency-cooldowns)). 
-    This gives maintainers of dependencies time to react.
-- Regularly run vulnerability scans for your dependencies.
-    - [GitHub Dependabot](https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/dependabot-quickstart) for generic dependency checks.
-    - [OWASP dependency check for web applications](https://devguide.owasp.org/en/05-implementation/02-dependencies/01-dependency-check/).
-    - Python dependency checks: [`pip-audit`](https://github.com/pypa/pip-audit) 
-      and [`uv audit`](https://docs.astral.sh/uv/reference/cli/#uv-audit).
-- Run security scans for files.
-    - Example: [clamscan](https://docs.clamav.net/manual/Usage/Scanning.html)
+On the other hand, be careful with dependencies that only add trivial or obscure functionality.
+
+TODOs: fix the refs [8] and [7]; add Stefan's comments; 
+
+**Obtain _dependencies_ and _developer tools_ from trusted sources.**
+Choose providers that have an effective security policy in place for their content. 
+For example, GitHub only performs minimal checks on repositories. 
+Instead, for R, CRAN [8] has a thorough review process and strict guidelines.
+For Python, while PyPI does not review software by default, it has a mechanism
+for reporting and removing malware [7].
+Download software such as VSCode, RStudio, conda-forge and git directly from the developers' websites.
+Prefer software and packages that have been available for some time. This increases the likelihood that the community has not found any structural vulnerabilities or exposed the developer as being malicious.
+
+**Prefer widely used existing frameworks and tools, especially those implementing core security features.**
+They are likely more secure because they have been hardened "in the wild".
+
+**Prefer software and packages that are still under active development and that don't rely on outdated dependencies.**
+Outdated dependencies are more prone to security risks. 
+Projects under active development have contributors that can fix newly emerging security vulnerabilities.
+
+**Be mindful of the number of dependencies that are used in your project, including the ones used by the dependencies on their own.**
+The more dependencies you use, the higher the chance that one of them might be compromised.
+Consider checking for and removing dependencies that are no longer needed by your software.
+
+**Keep dependencies up to date.**
+This ensures that you and your users receive security fixes from dependencies.
+To reduce exposure to supply chain attacks, consider reducing immediate upgrades to new versions: 
+For instance, `uv` allows for specifying a time lag (for example, 1 week) for upgrading dependencies in deployed software ([dependency cooldowns](https://docs.astral.sh/uv/concepts/resolution/#dependency-cooldowns)). 
+This gives maintainers of dependencies time to react.
+
+**Regularly run vulnerability scans for your dependencies.**
+For generic dependency checks, one can use [GitHub Dependabot](https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/dependabot-quickstart).
+For web applications, OWASP [Dependency-Check](https://devguide.owasp.org/en/05-implementation/02-dependencies/01-dependency-check/) can check dependencies for vulnerabilities.
+For Python projects, dependencies can be checked with [`pip-audit`](https://github.com/pypa/pip-audit) or [`uv audit`](https://docs.astral.sh/uv/reference/cli/#uv-audit).
+
+**Run security scans for files.**
+For instance, untrusted files can be checked with [clamscan](https://docs.clamav.net/manual/Usage/Scanning.html).
+
 
 ## Ethics & Data Privacy
 
