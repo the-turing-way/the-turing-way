@@ -403,8 +403,8 @@ project:
                   title: Persona Creation Tool
                 - file: project-design/stakeholders/persona/persona-contributors.md
                   title: Contributor Pathways
-        - title: Assessing Impact
-          file: project-design/assessing-impact.md
+        - file: project-design/assessing-impact.md
+          title: Assessing Impact
           children:
             - file: project-design/assessing-impact-for-social-change/timescale-of-impact.md
               title: The Timescale of Impact
