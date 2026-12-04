@@ -404,13 +404,13 @@ project:
                 - file: project-design/stakeholders/persona/persona-contributors.md
                   title: Contributor Pathways
         - title: Assessing Impact
-          file: project-design/assessing-impact.md
+          file: project-design/assessing-impact-for-social-change.md
           children:
-            - file: project-design/assessing-impact-for-social-change/timescale-of-impact.md
+            - file: project-design/assessing-impact/timescale-of-impact.md
               title: The Timescale of Impact
-            - file: project-design/assessing-impact-for-social-change/theory-of-change-and-logical-models.md
+            - file: project-design/assessing-impact/theory-of-change-and-logical-models.md
               title: Theory of Change and Logical Models
-            - file: project-design/assessing-impact-for-social-change/beyond-western-assessment.md
+            - file: project-design/assessing-impact/beyond-western-assessment.md
               title: Beyond Western Assessment
         - title: Information Management
           file: project-design/info-management.md
