@@ -419,7 +419,6 @@ project:
               title: File Naming Convention
             - file: project-design/info-management/code-styling.md
               title: Code Styling
-              children:
         - title: Data Security and Governance
           file: project-design/data-security.md
           children:
