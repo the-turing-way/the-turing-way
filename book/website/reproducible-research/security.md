@@ -191,19 +191,17 @@ On the one hand, don't reinvent the wheel; there are myriads of great open sourc
 That means you do not need to build that functionality on your own!
 On the other hand, be careful with dependencies that only add trivial or obscure functionality.
 
-TODOs: fix the refs [8] and [7]; add Stefan's comments; 
-
 **Obtain _dependencies_ and _developer tools_ from trusted sources.**
 Choose providers that have an effective security policy in place for their content. 
 For example, GitHub only performs minimal checks on repositories. 
-Instead, for R, CRAN [8] has a thorough review process and strict guidelines.
+Instead, for R, CRAN [@rcore2026policy] has a thorough review process and strict guidelines.
 For Python, while PyPI does not review software by default, it has a mechanism
-for reporting and removing malware [7].
+for reporting and removing malware [@pypi2026reporting].
 Download software such as VSCode, RStudio, conda-forge and git directly from the developers' websites.
 Prefer software and packages that have been available for some time. This increases the likelihood that the community has not found any structural vulnerabilities or exposed the developer as being malicious.
 
 **Prefer widely used existing frameworks and tools, especially those implementing core security features.**
-They are likely more secure because they have been hardened "in the wild".
+This increases the likelihood that the community has not found any structural vulnerabilities or exposed the developer as being malicious
 
 **Prefer software and packages that are still under active development and that don't rely on outdated dependencies.**
 Outdated dependencies are more prone to security risks. 
@@ -252,13 +250,12 @@ The chapter [Data Privacy Strategies](#pd-sdpm-privacy) discusses specific strat
 
 The Application Security Verification Standard (@cuthbert_application_2025) is a list of application security requirements that architects, developers, testers, security professionals, tool vendors, and consumers can use to define, build, test, and verify secure applications.
 
-The Open Worldwide Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software: @noauthor_devguide_nodate
+The Open Worldwide Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software: @owasp2026guide
 It provides dedicated sections about security design and security principles with a secure product design cheat sheet:
 
-- @noauthor_security_design_nodate
-- @noauthor_security_principles_nodate
-- @noauthor_secure_cheatsheet_nodate
+- Principles of security: @owasp2026principles 
+- Secure software design: @owasp2026design
+- Secure product design cheat sheet: @owasp2026cheatsheet
 
-In Github and similar services, you can give instructions for how to report a security vulnerability in your project by adding a security policy to your repository: @noauthor_github_security_policy_nodate.
+In Github and similar services, you can give instructions for how to report a security vulnerability in your project by adding a security policy to your repository: @github2026policy.
 
-PyPI and CRAN provide programming language-specific policies for Python and R packages respectively: @noauthor_pypi_reporting_nodate, @noauthor_cran_policy_nodate.
