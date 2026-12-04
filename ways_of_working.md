@@ -47,22 +47,19 @@ Hosted all throughout the year, our recurring community calls are important and 
 Some require signing up (📝) and some don't (✅).
 All members are welcome to join these calls! ✨
 
-- ✅ **Collaboration Café**: These are online coworking spaces for everyone, hosted fortnightly from 15:00 to 17:00 UK time. Here you can meet others from the community, do some focused co-writing, or catch up with the Working Groups ([Collaboration Café Chapter](https://book.the-turing-way.org/community-handbook/coworking/coworking-collabcafe)).
-- 📝 **Community forums**: These calls are hosted every two months by the project delivery team to share governance-related updates with the community.
-- 📝 **Onboarding calls**: These calls are hosted every two months by the community management WG to onboard new members of the community in the project ([Onboarding and Offboarding Chapter](https://book.the-turing-way.org/community-handbook/onboarding-offboarding)).
-- 📝 **Fireside Chats**: _The Turing Way_ members collaborate with different communities to co-design and co-host Fireside Chat events that are informal yet structured discussions on topics of shared interests across research/data science communities ([Fireside Chat Chapter](https://book.the-turing-way.org/community-handbook/fireside-chat)).
-
-### Working Groups and Meetings
-
-- ✅ **Translation and Localisation Meetings**: Every second Wednesday at 14:30 UK time, members of the Translation and Localisation Working Groups share this coworking space to carry out translation work across several languages, and support each other ([Translation Chapter](https://book.the-turing-way.org/community-handbook/translation)).
-- ✅ **Infrastructure Monthly Meetings**: Every second Tuesday of the month, at 16:00 UK time, members of the Infrastructure Working Groups work together on infrastructure-related maintenance and development efforts ([Infrastructure Chapter](https://book.the-turing-way.org/community-handbook/infrastructure)).
-- ✅ **Accessibility Monthly Meeting**s: Every second Monday of the month, at 17:00 UK time, members of the Accessibility Working Group work together on access-related chapters and guidance for the community ([Accessibility Chapter](https://book.the-turing-way.org/community-handbook/accessibility)).
+- ✅ **Collaboration Café**: These are online coworking spaces for everyone, hosted on the first and third Wednesdays (look up community calendar for dates and times). Here you can meet others from the community, do some focused co-writing, or catch up with the Working Groups ([Collaboration Café Chapter](https://book.the-turing-way.org/community-handbook/coworking/coworking-collabcafe)).
+- 📝 **Community forums**: These calls are hosted every 2-3 months by the project delivery team to share governance-related updates with the community.
+- **Working Groups and Meetings**: Our working groups - ([Community Management](https://book.the-turing-way.org/pathways/pathways-community-management-operations/), [Infrastructure](https://book.the-turing-way.org/community-handbook/infrastructure), and [Translation and Localisation](https://book.the-turing-way.org/community-handbook/translation)) meet regularly online synchronously and asynchronously. _Please connect with the working groups via our Slack channels to learn about and attend their respective meetings._
 
 ### Group-Specific Events and Meetings 
 
 - **Book Dash**: These bi-yearly online or hybrid events are hosted by the Book Dash Working Group. These are less intense versions of Book Sprint, inviting members through an application-based selection process to work on specific areas of the book and/or community initiatives ([Book Dash Chapter](https://book.the-turing-way.org/community-handbook/bookdash)).
-- **Coworking Calls**: Every Monday, from 11:00 to 12:00 UK time, the project delivery team and members from across different Working Groups use these coworking calls to catch up on their task lists ([Coworking Call Chapter](https://book.the-turing-way.org/community-handbook/coworking/coworking-weekly)).
 - **Steering Committee Meetings**: These meetings will be organised on a monthly basis for the members working together at the Constitutional Level. Dates and times will be decided with the members of the Steering Committee.
+
+_Currently paused and looking for volunteers to plan/host these:_
+- 📝 **Onboarding calls**: These calls are hosted every two months by the community management WG to onboard new members of the community in the project ([Onboarding and Offboarding Chapter](https://book.the-turing-way.org/community-handbook/onboarding-offboarding)).
+- 📝 **Fireside Chats**: _The Turing Way_ members collaborate with different communities to co-design and co-host Fireside Chat events that are informal yet structured discussions on topics of shared interests across research/data science communities ([Fireside Chat Chapter](https://book.the-turing-way.org/community-handbook/fireside-chat)).
+- **Coworking Calls**: The project members from across different Working Groups connect through ad-hoc or organised coworking calls outside the Collaboration Cafés to catch up on their task lists ([Coworking Call Chapter](https://book.the-turing-way.org/community-handbook/coworking/coworking-weekly)).
 
 ## Commitments
 
