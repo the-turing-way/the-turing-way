@@ -26,7 +26,6 @@ Consult with your institution for aligning with their policies.
 The security principles introduced on this page can be applied to:
 
 1. [Secure development](#rr-secure-development)
-2. [Secure deployment](#rr-secure-deployment)
 1. [Web server security](#rr-webserver)
 
 Modern computing systems, particularly cloud services, are highly complex and rely on many interacting hardware and software components maintained by different organizations.

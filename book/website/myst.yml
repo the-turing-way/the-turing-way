@@ -271,8 +271,6 @@ project:
           children:
             - file: reproducible-research/security/security-development.md
               title: Secure Development
-            - file: reproducible-research/security/security-deployment.md
-              title: Secure Deployment
             - file: reproducible-research/security/security-webserver.md
               title: Web Server Security
         - file: reproducible-research/testing.md
