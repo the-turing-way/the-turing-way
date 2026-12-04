@@ -10,10 +10,12 @@ It touches upon the following basic concepts:
 1. Client: a software that makes a request to a server. This can be a web browser that opens a web page that runs on a web server.
 1. Reverse proxy: a server that does not host any content itself, but is exposed to the publicly accessible internet with the task to filter and forward incoming requests to an application server.
 
-Note: both 'server' and 'client' are often used in an ambiguous manner, referring to either software or hardware.
+:::{hint} 
+both 'server' and 'client' are often used in an ambiguous manner, referring to either software or hardware.
 The term 'server' sometimes means an (application) server software that provides data through a network, or to a computer running that software.
 Equivalently, a client sometimes refers to a software that communicates with a server, or a computer that runs that software.
 Therefore, the rest of this section avoids the terms as much as possible, or disambiguates them explicitly.
+:::
 
 ### Server and Network Basics
 
