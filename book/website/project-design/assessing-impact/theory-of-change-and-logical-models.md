@@ -8,6 +8,16 @@ However, we can still use them as tools of imagination and negotiation. For the 
 
 A Theory of Change and a Logical Framework are not the same thing. They serve different purposes, have different structures, and operate at different levels of abstraction.
 
+```{figure} https://zenodo.org/api/iiif/record:10556824:Theory-of-change-colours.jpg/full/full/0/default.jpg
+---
+name: pd-assessing-impact-toc-diagram
+alt: A detailed, colour-coded diagram illustrating a non-linear Theory of Change. The layout shows a complex web of interconnected boxes and arrows rather than a simple left-to-right flow. A central or far-right box represents the long-term societal goal. To the left, multiple pathways of preconditions branch out, overlap, and curve back on themselves, forming feedback loops where later outcomes influence earlier steps. Different colours distinguish between various interventions, underlying assumptions, and external contextual factors. The visual complexity highlights the messy, interdependent reality of social ecosystems and demonstrates how change happens through multiple, intersecting routes rather than a single straight line.
+width: 80%
+align: center
+---
+An example of a non-linear Theory of Change map showing interconnected pathways and feedback loops. Image credit: [Zenodo Record 10556824](https://zenodo.org/records/10556824).
+```
+
 (pd-assessing-impact-theory-of-change-and-logical-models-toc)=
 ## What a Theory of Change is
 
