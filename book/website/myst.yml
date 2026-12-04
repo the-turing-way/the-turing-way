@@ -87,6 +87,8 @@ project:
               title: Barriers
             - file: reproducible-research/overview/overview-resources.md
               title: Resources
+        - file: reproducible-research/ai-agent-standards.md
+          title: AI Agent Skills and Tools
         - file: reproducible-research/open.md
           title: Open Research
           children:
