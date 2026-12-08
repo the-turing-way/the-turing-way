@@ -2,6 +2,7 @@
 # Using figures in _The Turing Way_
 
 We encourage you to use images in _The Turing Way_ book chapters to help readers understand the concepts discussed in the chapter better.
+
 This section of the style guide will explain how to use [MyST Markdown](xref:myst-guide) to add them to the book with appropriate {ref}`alt text<ch-style-figures-alttext>` and {ref}`captions<ch-style-figures-caption>`.
 This is sometimes tricky, refer to the {ref}`ch-style-figures-advanced` section for troubleshooting.
 
@@ -117,6 +118,8 @@ for more on multi-line strings in yaml see: [Demystifying YAML Multiline Strings
 
 After a figure is added in a chapter, it can be referenced using its label.
 For example, we can reference the figure above like `[](#first-pull-request)`, which renders as [](#first-pull-request).
+
+You can also use the `embed` directive. To find more about embedding, visit [the MyST documentation](https://mystmd.org/guide/embed#docs-embed).
 
 (ch-style-figures-advanced)=
 ## Advanced features and "gotchas"
