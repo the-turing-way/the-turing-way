@@ -65,6 +65,33 @@ jobs:
         with:
           # NOTE: This version should match the version we are setting in netlify.toml
           python-version: "3.14"
+          cache: pip
+          cache-dependency-path: book/requirements*.txt
+
+      - name: Restore MyST web-response cache
+        if: ${{ !contains(github.head_ref, 'all-contributors') }}
+        uses: actions/cache@v6
+        with:
+          path: book/website/_build/cache
+          key: myst-cache-${{ runner.os }}-v1-${{ hashFiles('book/requirements*.txt', 'book/website/myst.yml') }}-${{ github.run_id }}
+          restore-keys: |
+            myst-cache-${{ runner.os }}-v1-${{ hashFiles('book/requirements*.txt', 'book/website/myst.yml') }}-
+            myst-cache-${{ runner.os }}-v1-
+
+      - name: Restore MyST theme and web libraries
+        if: ${{ !contains(github.head_ref, 'all-contributors') && !contains(matrix.os, 'windows') }}
+        uses: actions/cache@v6
+        with:
+          path: book/website/_build/templates
+          key: myst-theme-${{ runner.os }}-v1-${{ hashFiles('book/website/myst.yml') }}-${{ github.run_id }}
+          restore-keys: |
+            myst-theme-${{ runner.os }}-v1-${{ hashFiles('book/website/myst.yml') }}-
+            myst-theme-${{ runner.os }}-v1-
+
+      - name: Show restored cache sizes
+        if: ${{ !contains(github.head_ref, 'all-contributors') }}
+        run: |
+          du -sh book/website/_build/cache book/website/_build/templates 2>/dev/null || echo "no cache restored"
 
       - name: Install dependencies
         # ignore pull requests from the all-contributors bot
