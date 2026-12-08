@@ -104,6 +104,9 @@ To serve the book locally run,
 make serve
 ```
 
+The `serve` target starts Jupyter Book as a Python module, which can help when the `jupyter-book` executable is not on your `PATH`.
+It uses the `python` interpreter available in your shell, so activate the environment where you installed the book dependencies first.
+
 Once the build has succeeded, you can open <http://localhost:3000/> in your browser.
 
 ```{tip}
