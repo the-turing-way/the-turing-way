@@ -5735,6 +5735,33 @@
       "contributions": [
         "content"
       ]
+    },
+    {
+      "login": "bercedev",
+      "name": "berce",
+      "avatar_url": "https://avatars.githubusercontent.com/u/75228263?v=4",
+      "profile": "https://github.com/bercedev",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "Sukhdeep-Singh-Panesar",
+      "name": "Sukhdeep Singh . ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/180133321?v=4",
+      "profile": "http://sukhdeep-portfolio-lyart.vercel.app",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "Prabhu-LANL",
+      "name": "Prabhu S. Khalsa",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109241084?v=4",
+      "profile": "https://github.com/Prabhu-LANL",
+      "contributions": [
+        "bug"
+      ]
     }
   ]
 }
