@@ -1,6 +1,6 @@
 (ch-bookdash-coorganisation)=
 
-# Book Dash Coorganisation
+# Book Dash: Working with a Co-organiser
 
 Esther to add the text here!
 
