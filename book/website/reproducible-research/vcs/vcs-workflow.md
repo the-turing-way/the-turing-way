@@ -42,3 +42,10 @@ In many version control systems (or in a special document if you do manual versi
 Clear and concise comments make it easier to get an fast overview of the changes that were made in each versions.
 This ensures that it is easy to find what you are looking for when you need to go back to a past version.
 Your collaborators will thank you, but so will future versions of yourself.
+
+(rr-vcs-workflow-signing-commits)=
+## Signing commits and tags
+
+Signing commits helps ensure the integrity of contributions.
+By verifying signatures we can validate who has created a commit.
+In `git`, GNU privacy guard (GPG) [can be used to sign commits and validate signatures. 
