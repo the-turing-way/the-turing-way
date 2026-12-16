@@ -12,6 +12,9 @@ Do not be discouraged if this list of tasks seems insurmountable.
 - Write unit tests for all your code units.
 - Write integration tests to check the integration between units.
 - Write a few system tests. Prioritise common and important paths through the program.
+  - If your software supports cancellation, queue two analyses that write to different files in an empty folder.
+    Cancel the first before either starts.
+    Process the queue and check that the folder contains only the second output file.
 - Write regression tests. Regression tests can exist at any level of testing.
 - If appropriate for your project write acceptance tests.
 - Add runtime tests into your project.
