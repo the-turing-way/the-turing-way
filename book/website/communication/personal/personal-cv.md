@@ -25,6 +25,9 @@ Below you can find examples that some research funders use:
 * [Swiss National Science Foundation CV](https://www.snf.ch/en/gKcnwW6aEft4bMPF/page/your-curriculum-vitae-all-about-the-cv-format) (SNSF)
 * [BioSketch](https://grants.nih.gov/grants-process/write-application/forms-directory/biosketch#biosketch-) (NIH)
 
+As well as institutional templates: 
+* [Helmholtz Modular Curriculum Vitae Template](https://doi.org/10.5281/zenodo.21292655)
+
 It is important to check which template you need to follow, what restrictions are in place (such as word count or mentions of gender/names) and whether there is available guidance or example CVs. 
 
 (cm-personal-narrative-cv-overview)=
