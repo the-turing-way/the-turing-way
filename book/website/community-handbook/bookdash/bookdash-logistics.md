@@ -5,10 +5,11 @@ We have created the following checklists, which are chronologically structured t
 ## Before the Event
 
 - [ ] Establish a Book Dash Planning committee by inviting returning members of the event
+- [ ] Consider whether you want to co-organize the Book Dash with another community [](#insert-ref-here)
 - [ ] Finalise dates based on the location and organisers' availability
 - [ ] Book location for in-person events
-- [ ] Set up an online platform ([Zoom](https://zoom.us/), or other accessible software) for remote collaboration
-- [ ] Set up a form (see a template {ref}`here<ch-bookdash-application-additional-materials>`) for application by updating the previous version of the form
+- [ ] Set up an online platform such as ([Zoom](https://zoom.us/), or other accessible software) for remote collaboration
+- [ ] Set up a form (see a [template](#ch-bookdash-application-additional-materials) for application by updating the previous version of the form
 - [ ] Discuss with co-organisers if some resources (such as email drafts or templates) need to be updated
 - [ ] Write a short description for online advertisement
 - [ ] Clearly state the following information in an application form and later communicate by email with the selected participants:
@@ -28,7 +29,7 @@ We have created the following checklists, which are chronologically structured t
 - [ ] Send a reminder in next newsletters with more details if needed
 - [ ] Set an Eventbrite page with a registration code for the selected participants
 - [ ] Close the application round in time (1-2 months ahead of the event)
-- [ ] Set-up a form for reviewing applications (see {ref}`ch-bookdash-application-rubrics` for details)
+- [ ] Set-up a form for reviewing applications (see [](#ch-bookdash-application-rubrics) for details)
 - [ ] Review applications in a designated panel (Book Dash Planning Committee) using Book Dash Rubrics for selection
 - [ ] Set up another meeting with the Book Dash Planning Committee to discuss the applications and finalise the selection
   * Use this meeting to also allocate tasks for during and after the event (indicate that on the GitHub issues)
@@ -36,7 +37,7 @@ We have created the following checklists, which are chronologically structured t
 - [ ] Send an email to the unselected attendees with feedback
 - [ ] Set up an email chain and a Slack channel to connect all members and share updates
 - [ ] Update presentation for introducing the project to the participants on day-1 of the Book Dash
-- [ ] Update shared HackMD for `pre-event calls<ch-template-bookdash-precall>`, {ref}`book dash event<ch-template-bookdash-notes>` and {ref}`feedback<ch-template-bookdash-feedback>`
+- [ ] Update shared HackMD for [pre-event calls](#ch-template-bookdash-precall), [book dash event](#ch-template-bookdash-notes) and [feedback](#ch-template-bookdash-feedback)
 - [ ] Provide details on Code of Conduct, contribution guideline and ways to get involved in an ongoing discussion
 - [ ] Host the onboarding call one week before the event to share logistics and facilitate the drafting of SMART goals
 - [ ] Group participants into the proposed working groups as per their SMART goals from the onboarding call
