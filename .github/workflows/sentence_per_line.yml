@@ -1,0 +1,88 @@
+name: Check one sentence per line
+
+on:
+  pull_request:
+    paths:
+      - "**.md"
+      - "python/one_sentence_per_line.py"
+  push:
+    branches: [main]
+    paths:
+      - "**.md"
+      - "python/one_sentence_per_line.py"
+
+permissions:
+  contents: read
+
+jobs:
+  sentence-per-line:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # needed to diff against the base branch
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Find changed Markdown files
+        id: changed
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            range="origin/${BASE_REF}...HEAD"
+          elif [ -n "$BEFORE_SHA" ] && ! echo "$BEFORE_SHA" | grep -qE '^0+$'; then
+            range="${BEFORE_SHA}...HEAD"
+          else
+            range="HEAD~1...HEAD"
+          fi
+          # Added/modified/renamed .md files only (deleted files are skipped)
+          git diff --name-only --diff-filter=AMR "$range" -- '*.md' > changed_md.txt
+          echo "Changed Markdown files:"; cat changed_md.txt
+
+      - name: Dry-run the formatter
+        run: |
+          failed=()
+          : > report.md
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            if ! python python/one_sentence_per_line.py --dry-run "$f" > diff.txt; then
+              failed+=("$f")
+              echo "::error file=$f::Not formatted as one sentence per line. Run: python python/one_sentence_per_line.py \"$f\""
+              {
+                echo "<details><summary><code>$f</code></summary>"
+                echo
+                echo '```diff'
+                cat diff.txt
+                echo '```'
+                echo "</details>"
+                echo
+              } >> report.md
+            fi
+          done < changed_md.txt
+
+          if [ ${#failed[@]} -eq 0 ]; then
+            echo "All changed Markdown files are formatted correctly. ✅" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          {
+            echo "## ❌ Markdown files need one-sentence-per-line formatting"
+            echo
+            echo "Run the following from the repository root, then commit the result:"
+            echo
+            echo '```bash'
+            for f in "${failed[@]}"; do
+              echo "python python/one_sentence_per_line.py \"$f\""
+            done
+            echo '```'
+            echo
+            echo "### Proposed changes"
+            echo
+            cat report.md
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+          exit 1
