@@ -101,7 +101,8 @@ The choice of repository can depend on multiple factors:
 - Access restrictions
 
 You can search for relevant repositories on [re3data](https://www.re3data.org/) and [FAIRsharing](https://fairsharing.org/). 
-However, a search will likely result in a long list of repositories, which you will need to narrow down. 
+The [NIH also maintains a list of domain specific repositories](https://www.nlm.nih.gov/NIHbmic/domain_specific_repositories.html).
+A search will likely result in a long list of repositories, which you will need to narrow down. 
 The following questions may help you with that:
 
 - Is the data repository discipline-specific and community-recognised? 
