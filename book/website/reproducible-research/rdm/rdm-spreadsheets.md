@@ -39,6 +39,12 @@ If you can still get all the information that you stored in your sheet, then you
 ```{tip}
 If you want to use color to help with a rapid highlight in your document, create a new column to indicate which cells are highlighted (it becomes a part of your data).
 In addition to the visual feedback, you can now also use this information to filter or sort your data and get the highlighted cells quickly.
+
+If you receive a workbook that already uses fill color to record data quality, keep the original and consult its legend before exporting.
+Record each quality category in an explicit field and check that field in the exported CSV.
+The [Berlin bicycle-count workbook example](https://spreadsheettoapp.ai/case-studies/berlin-cycle-counts) shows why this matters.
+Cell `AE85` in the 2025 worksheet contains `180` and has the flagged fill shown in the legend.
+A plain CSV export of the values retains `180` and loses the flag, so the example extracts the quality categories before making the CSV summaries.
 ```
 
 (rr-rdm-spreadsheets-format)=
