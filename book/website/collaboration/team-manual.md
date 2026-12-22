@@ -205,3 +205,4 @@ This summary is based on an [X (formerly Twitter) Thread by \@samuelmehr](https:
 * [Ten simple rules for how you can help make your lab a better place as a graduate student or postdoc](https://doi.org/10.1371/journal.pcbi.1010673)
 * [Ten simple rules to cultivate belonging in collaborative data science research teams](https://doi.org/10.1371/journal.pcbi.1010567)
 * [Building a culture of open and reproducible science](https://www.youtube.com/watch?v=__PNXPl2xq0&list=PLeDygc8TN_J6h3RbDDVPW5oTJzRBVg7BQ&index=3&t=3472s)
+* [What to say when they ask you about Research Culture](https://theauditorium.blog/2026/06/16/what-to-say-when-they-ask-you-about-research-culture/)
