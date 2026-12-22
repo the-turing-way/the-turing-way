@@ -72,29 +72,29 @@ This way, you will get to know about our project and understand more about how y
 
 ## Support in-person, hybrid and remote participation
 
-Previous Book Dashes have been organised for in-person participation in venues located in the UK (the home country of the project) and the Netherlands, as hybrid events, or entirely online.
+Previous Book Dashes have been organised for in-person participation in venues located in the UK (the original home country of the project), the USA, and the Netherlands, as hybrid events, or entirely online.
 
 **For participants attending a Book Dash in person:** 
-* All the participants who need to travel to the event's venue are offered financial support to cover their travel, accommodation, and related expenses such as childcare or special accessibility requirements.
-* In the past, due to the funding model of _The Turing Way_, we had to limit our selection to contributors within European countries.
+* Pending on whether funding is available, participants who need to travel to the event's venue may be offered financial support to cover their travel, accommodation, and related expenses such as childcare or special accessibility requirements.
+Get in touch with the organising team to discuss the possibilities. 
 
 **For participants attending a Book Dash remotely:** 
 * We have experimented with hybrid (partial remote) participation where one of the participants coordinated with their team remotely.
 Based on the success of this hybrid format and further demand for more remote participation, we have had two virtual events that did not involve travel.
-In the future, we aim to experiment with a multi-hub format allowing multiple small groups across the globe to meet in person as they work synchronously with other international contributors remotely.
-* Financial support is made available to support the remote accessibility requirements of the participants at hybrid and fully remote Book Dashes.
+We aim to experiment with a multi-hub format allowing multiple small groups across the globe to meet in person as they work synchronously with other international contributors remotely.
+* Where funding is available, financial support is made available to support the remote accessibility requirements of the participants at hybrid and fully remote Book Dashes.
 It includes (but is not limited to) temporary access to high-speed internet, childcare grants and live transcription during the event.
 These bursaries are also available for the rent or purchase of small hardware items such as headphones or webcams to enhance participants' overall experience.
-* There is also financial support for subsistence costs such as buying meals or treats for the online social events during the Book Dash.
+* Where funding is available, there is also financial support for subsistence costs such as buying meals or treats for the online social events during the Book Dash.
 
 ## Organising a Local Hub
 
 As part of the wider online Book Dash event it is possible to organise local hubs that take place in person over 1–2 days in the same week as the online Book Dash. 
-In the past, these hubs have been organised at London and Bristol in the UK, as well as Amsterdam and Delft in the Netherlands.
+In the past, these hubs have been organised at London and Bristol in the UK, Memphis - Tennessee in the USA, as well as Amsterdam, The Hague, Delft and Utrecht in the Netherlands.
 
 To organise a hub, you will need to consider which days are most suitable to organise the in-person event. 
 This may depend on your availability, the availability of rooms, or events that take place during the Book Dash event. 
-For the TU Delft Hub we always organised the in-person hub on the Tuesday and the Wednesday, so that we avoid the first online day which is focused on introductions, as well as the 'scriberia' day that usually takes place on Thursday. 
+For the TU Delft Hub we always organised the in-person hub on the Tuesday and the Wednesday, so that we avoid the first online day which is focused on introductions, as well as the 'Scriberia' day that usually takes place on Thursday. 
 You will need to arrange or consider the following: 
 
 - Book an event location based on the amount of registrations you will expect (maximum 20 persons, realistically speaking it will probably be more towards 10 people joining)
@@ -114,6 +114,6 @@ You will need to arrange or consider the following:
 
 ## More Resources on Book Dash
 
-In this chapter, we discuss the {ref}`application<ch-bookdash-application>`, {ref}`event preparation and participant selection<ch-bookdash-preparation>` and {ref}`event preparation<ch-bookdash-events>` processes.
+In this chapter, we discuss the [application](#ch-bookdash-application, [event preparation and participant selection](#ch-bookdash-preparation) and [event preparation](#ch-bookdash-events) processes.
 
-All the templates related to book Dashes are provided in the {ref}`community template collection<ch-templates>`.
+All the templates related to book Dashes are provided in the [community template collection](#ch-templates).

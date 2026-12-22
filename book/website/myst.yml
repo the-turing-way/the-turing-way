@@ -1047,6 +1047,8 @@ project:
               title: Book Dash Logistics
             - file: community-handbook/bookdash/bookdash-illustrator.md
               title: Working With an Illustrator
+            - file: community-handbook/bookdash/bookdash-coorganisation.md
+              title: Working with a Co-organiser
             - file: community-handbook/bookdash/bookdash-selection.md
               title: Participant Selection Process
             - file: community-handbook/bookdash/bookdash-events.md
