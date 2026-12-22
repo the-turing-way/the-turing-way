@@ -97,7 +97,7 @@ def check_all_files(
             text = f.read()
             text = remove_comments(text)
             if bad_phrase in text.lower():
-                failed.append(filename.name)
+                failed.append(filename)
 
     return failed
 
