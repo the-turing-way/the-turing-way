@@ -623,6 +623,8 @@ project:
               title: Guidance on Peer Review for a Journal
             - file: communication/peer-review/peer-review-code.md
               title: Guidance on Code Review
+            - file: communication/peer-review/peer-review-data.md
+              title: Guidance on Data Review
             - file: communication/peer-review/peer-review-resources.md
               title: Resources
         - file: communication/binder.md
