@@ -3,7 +3,7 @@
 
 ***This guide covers topics related to effective communication in research.***
 
-Data analysis process, statistics and project development can be overwhelming to make available to and to explain to people, especially when they are not already involved in this process.
+Data analysis, statistics and project development can be difficult to communicate, especially to people who are not already involved in these processes.
 Therefore, data scientists should not only have a good understanding of data analysis techniques but also develop skills to communicate insights from their work in a clear, open, and accessible format that can help key stakeholders make meaningful decisions.
 There are many ways we can convey our insights responsibly that can resonate with and impact our target audience.
 
