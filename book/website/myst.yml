@@ -106,6 +106,8 @@ project:
               title: Checklist
             - file: reproducible-research/open/open-resources.md
               title: Resources
+            - file: reproducible-research/open/model-openness.md
+              title: Model Openness
         - file: reproducible-research/vcs.md
           title: Version Control
           children:
